@@ -1,0 +1,59 @@
+﻿@page "/rent-records/property/{Id:int}"
+@using PropertyManagementApp.Shared.DTOs
+@inject HttpClient Http
+
+<PageTitle>Property Ledger</PageTitle>
+
+@if (property == null)
+{
+    <MudProgressCircular Indeterminate="true" />
+}
+else
+{
+    <MudText Typo="Typo.h4" Class="mb-4">@property.Address — Property Ledger</MudText>
+
+    <MudGrid>
+        <MudItem xs="12" sm="6" md="3">
+            <MudCard>
+                <MudCardContent>
+                    <MudText Typo="Typo.subtitle2">Total Charged</MudText>
+                    <MudText Typo="Typo.h6">@totalCharged.ToString("C")</MudText>
+                </MudCardContent>
+            </MudCard>
+        </MudItem>
+        <MudItem xs="12" sm="6" md="3">
+            <MudCard>
+                <MudCardContent>
+                    <MudText Typo="Typo.subtitle2">Maintenance Expenses</MudText>
+                    <MudText Typo="Typo.h6">@maintenanceCost.ToString("C")</MudText>
+                </MudCardContent>
+            </MudCard>
+        </MudItem>
+        <MudItem xs="12" sm="6" md="3">
+            <MudCard>
+                <MudCardContent>
+                    <MudText Typo="Typo.subtitle2">Net Income</MudText>
+                    <MudText Typo="Typo.h6">@(totalCharged - maintenanceCost).ToString("C")</MudText>
+                </MudCardContent>
+            </MudCard>
+        </MudItem>
+    </MudGrid>
+}
+
+@code {
+    [Parameter] public int Id { get; set; }
+
+    private PropertyDTO? property;
+    private decimal totalCharged;
+    private decimal maintenanceCost;
+
+    protected override async Task OnInitializedAsync()
+    {
+        property = await Http.GetFromJsonAsync<PropertyDTO>($"api/properties/{Id}");
+        var schedules = await Http.GetFromJsonAsync<List<RentScheduleDTO>>($"api/rentschedules?propertyId={Id}");
+        var projects = await Http.GetFromJsonAsync<List<MaintenanceProjectDTO>>($"api/maintenanceprojects?propertyId={Id}");
+
+        totalCharged = schedules?.Sum(s => s.BaseRent + s.LateFee) ?? 0;
+        maintenanceCost = projects?.Sum(p => p.BidAmount) ?? 0;
+    }
+}

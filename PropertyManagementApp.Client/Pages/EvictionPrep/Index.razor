@@ -1,0 +1,92 @@
+﻿@page "/eviction-prep"
+@using PropertyManagementApp.Shared.DTOs
+@inject HttpClient Http
+@inject NavigationManager Nav
+
+<PageTitle>Eviction Prep</PageTitle>
+
+<MudAlert Severity="Severity.Warning" Class="mb-4">
+    This toolkit provides document templates and general process guidance only. It does NOT constitute legal advice. Always consult a licensed attorney before initiating eviction proceedings.
+</MudAlert>
+
+<MudText Typo="Typo.h4" Class="mb-4">Eviction Cases</MudText>
+
+<MudButton Variant="Variant.Filled" Color="Color.Primary" Class="mb-4"
+           OnClick="@(() => newCaseVisible = true)">
+    Start New Case
+</MudButton>
+
+@if (cases == null)
+{
+    <MudProgressCircular Indeterminate="true" />
+}
+else
+{
+    <MudDataGrid T="EvictionCaseDTO" Items="cases" Filterable="true">
+        <Columns>
+            <PropertyColumn Property="x => x.TenantName" Title="Tenant" />
+            <PropertyColumn Property="x => x.PropertyAddress" Title="Property" />
+            <PropertyColumn Property="x => x.Reason" Title="Reason" />
+            <PropertyColumn Property="x => x.CaseOpenDate" Title="Opened" />
+            <PropertyColumn Property="x => x.Status" Title="Status" />
+            <TemplateColumn Title="Actions">
+                <CellTemplate>
+                    <MudButton Size="Size.Small" Variant="Variant.Filled" Color="Color.Primary"
+                               OnClick="@(() => ViewCase(context.Item.Id))">View</MudButton>
+                </CellTemplate>
+            </TemplateColumn>
+        </Columns>
+    </MudDataGrid>
+}
+
+<MudDialog @bind-Visible="newCaseVisible">
+    <TitleContent>Start New Eviction Case</TitleContent>
+    <DialogContent>
+        <MudSelect @bind-Value="newCase.TenantId" Label="Tenant" Class="mb-3">
+            @foreach (var t in tenants)
+            {
+                <MudSelectItem Value="@t.Id">@t.FirstName @t.LastName</MudSelectItem>
+            }
+        </MudSelect>
+        <MudSelect @bind-Value="newCase.PropertyId" Label="Property" Class="mb-3">
+            @foreach (var p in properties)
+            {
+                <MudSelectItem Value="@p.Id">@p.Address</MudSelectItem>
+            }
+        </MudSelect>
+        <MudSelect @bind-Value="newCase.Reason" Label="Reason">
+            <MudSelectItem Value="@("Late Rent")">Late Rent</MudSelectItem>
+            <MudSelectItem Value="@("Lease Violation")">Lease Violation</MudSelectItem>
+            <MudSelectItem Value="@("Other")">Other</MudSelectItem>
+        </MudSelect>
+    </DialogContent>
+    <DialogActions>
+        <MudButton OnClick="@(() => newCaseVisible = false)">Cancel</MudButton>
+        <MudButton Color="Color.Primary" OnClick="CreateCase">Start Case</MudButton>
+    </DialogActions>
+</MudDialog>
+
+@code {
+    private List<EvictionCaseDTO>? cases;
+    private List<TenantDTO> tenants = new();
+    private List<PropertyDTO> properties = new();
+    private bool newCaseVisible = false;
+    private EvictionCaseDTO newCase = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        cases = await Http.GetFromJsonAsync<List<EvictionCaseDTO>>("api/evictioncase");
+        tenants = await Http.GetFromJsonAsync<List<TenantDTO>>("api/tenants") ?? new();
+        properties = await Http.GetFromJsonAsync<List<PropertyDTO>>("api/properties") ?? new();
+    }
+
+    private void ViewCase(int id) => Nav.NavigateTo($"/eviction-prep/{id}");
+
+    private async Task CreateCase()
+    {
+        await Http.PostAsJsonAsync("api/evictioncase", newCase);
+        newCaseVisible = false;
+        newCase = new();
+        await OnInitializedAsync();
+    }
+}

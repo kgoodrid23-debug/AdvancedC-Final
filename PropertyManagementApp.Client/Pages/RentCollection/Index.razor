@@ -1,0 +1,48 @@
+﻿@page "/rent-collection"
+@using MudBlazor
+@using PropertyManagementApp.Shared.DTOs
+@inject HttpClient Http
+@inject NavigationManager Nav
+
+<PageTitle>Rent Collection</PageTitle>
+
+<MudText Typo="Typo.h4" Class="mb-4">Rent Collection</MudText>
+
+@if (schedules == null)
+{
+    <MudProgressCircular Indeterminate="true" />
+}
+else
+{
+    <MudDataGrid T="RentScheduleDTO" Items="schedules" Filterable="true" SortMode="SortMode.Multiple">        
+        <Columns>
+            <PropertyColumn Property="x => x.TenantName" Title="Tenant" />
+            <PropertyColumn Property="x => x.PropertyAddress" Title="Property" />
+            <PropertyColumn Property="x => x.Unit" Title="Unit" />
+            <PropertyColumn Property="x => x.DueDate" Title="Due Date" />
+            <PropertyColumn Property="x => x.BaseRent" Title="Rent" Format="C" />
+            <PropertyColumn Property="x => x.Status" Title="Status" />
+            <TemplateColumn Title="Actions">
+                <CellTemplate>
+                    <MudButton Size="Size.Small" Variant="Variant.Filled" Color="Color.Primary"
+                        OnClick="@(() => ViewDetail(context.Item.Id))">View
+                    </MudButton>
+                </CellTemplate>
+            </TemplateColumn>
+        </Columns>
+    </MudDataGrid>
+}
+
+@code {
+    private List<RentScheduleDTO>? schedules;
+
+    protected override async Task OnInitializedAsync()
+    {
+        schedules = await Http.GetFromJsonAsync<List<RentScheduleDTO>>("api/rentschedules");
+    }
+
+    private void ViewDetail(int id)
+    {
+        Nav.NavigateTo($"/rent-collection/{id}");
+    }
+}

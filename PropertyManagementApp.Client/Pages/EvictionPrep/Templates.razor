@@ -1,0 +1,83 @@
+﻿@page "/eviction-prep/templates"
+@using PropertyManagementApp.Shared.DTOs
+@inject HttpClient Http
+
+<PageTitle>Notice Templates</PageTitle>
+<MudText Typo="Typo.h4" Class="mb-4">Notice Templates</MudText>
+
+<MudButton Variant="Variant.Filled" Color="Color.Primary" Class="mb-4"
+           OnClick="@(() => { editingTemplate = new EvictionTemplateDTO(); showForm = true; })">
+    New Template
+</MudButton>
+
+@if (templates == null)
+{
+    <MudProgressCircular Indeterminate="true" />
+}
+else
+{
+    <MudTable Items="templates" Striped="true">
+        <HeaderContent>
+            <MudTh>Type</MudTh>
+            <MudTh>Title</MudTh>
+            <MudTh>Actions</MudTh>
+        </HeaderContent>
+        <RowTemplate>
+            <MudTd>@context.Type</MudTd>
+            <MudTd>@context.Title</MudTd>
+            <MudTd>
+                <MudButton Size="Size.Small" OnClick="@(() => EditTemplate(context))">Edit</MudButton>
+                <MudButton Size="Size.Small" Color="Color.Error" OnClick="@(() => DeleteTemplate(context.Id))">Delete</MudButton>
+            </MudTd>
+        </RowTemplate>
+    </MudTable>
+}
+
+@if (showForm && editingTemplate != null)
+{
+    <MudCard Class="mt-4" Style="max-width: 600px;">
+        <MudCardContent>
+            <MudTextField @bind-Value="editingTemplate.Type" Label="Type Slug" Class="mb-3" />
+            <MudTextField @bind-Value="editingTemplate.Title" Label="Title" Class="mb-3" />
+            <MudTextField @bind-Value="editingTemplate.BodyText" Label="Body Text" Lines="10" Class="mb-3" />
+        </MudCardContent>
+        <MudCardActions>
+            <MudButton Variant="Variant.Filled" Color="Color.Primary" OnClick="SaveTemplate">Save</MudButton>
+            <MudButton OnClick="@(() => showForm = false)">Cancel</MudButton>
+        </MudCardActions>
+    </MudCard>
+}
+
+@code {
+    private List<EvictionTemplateDTO>? templates;
+    private EvictionTemplateDTO? editingTemplate;
+    private bool showForm = false;
+
+    protected override async Task OnInitializedAsync()
+    {
+        templates = await Http.GetFromJsonAsync<List<EvictionTemplateDTO>>("api/evictiontemplates");
+    }
+
+    private void EditTemplate(EvictionTemplateDTO template)
+    {
+        editingTemplate = template;
+        showForm = true;
+    }
+
+    private async Task SaveTemplate()
+    {
+        if (editingTemplate!.Id == 0)
+            await Http.PostAsJsonAsync("api/evictiontemplates", editingTemplate);
+        else
+            await Http.PutAsJsonAsync($"api/evictiontemplates/{editingTemplate.Id}", editingTemplate);
+
+        showForm = false;
+        await OnInitializedAsync();
+    }
+
+    private async Task DeleteTemplate(int id)
+    {
+        await Http.DeleteAsync($"api/evictiontemplates/{id}");
+        await OnInitializedAsync();
+    }
+}

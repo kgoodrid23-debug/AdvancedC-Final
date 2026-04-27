@@ -1,0 +1,82 @@
+﻿@page "/invoicing/{Id:int}"
+@using PropertyManagementApp.Shared.DTOs
+@inject HttpClient Http
+@inject NavigationManager Nav
+@inject IJSRuntime JS
+
+<PageTitle>Invoice Detail</PageTitle>
+
+@if (invoice == null)
+{
+    <MudProgressCircular Indeterminate="true" />
+}
+else
+{
+    <MudButton Variant="Variant.Outlined" Class="mb-4 no-print"
+               OnClick="@(() => Nav.NavigateTo("/invoicing"))">Back</MudButton>
+    <MudButton Variant="Variant.Filled" Color="Color.Primary" Class="mb-4 no-print"
+               OnClick="Print">Print</MudButton>
+    <MudButton Variant="Variant.Filled" Color="Color.Success" Class="mb-4 no-print"
+               OnClick="SendInvoice">Send Invoice</MudButton>
+    <MudButton Variant="Variant.Filled" Color="Color.Warning" Class="mb-4 no-print"
+               OnClick="MarkPaid">Mark Paid</MudButton>
+
+    <MudText Typo="Typo.h5">Invoice #@invoice.Id</MudText>
+    <MudText>Tenant: @invoice.TenantName</MudText>
+    <MudText>Property: @invoice.PropertyAddress</MudText>
+    <MudText>Invoice Date: @invoice.InvoiceDate.ToShortDateString()</MudText>
+    <MudText>Due Date: @invoice.DueDate.ToShortDateString()</MudText>
+    <MudText>Status: @invoice.Status</MudText>
+
+    <MudDivider Class="my-3" />
+
+    <MudTable Items="invoice.LineItems" Striped="true">
+        <HeaderContent>
+            <MudTh>Description</MudTh>
+            <MudTh>Type</MudTh>
+            <MudTh>Qty</MudTh>
+            <MudTh>Unit Price</MudTh>
+            <MudTh>Total</MudTh>
+        </HeaderContent>
+        <RowTemplate>
+            <MudTd>@context.Description</MudTd>
+            <MudTd>@context.Type</MudTd>
+            <MudTd>@context.Quantity</MudTd>
+            <MudTd>@context.UnitPrice.ToString("C")</MudTd>
+            <MudTd>@((context.Quantity * context.UnitPrice).ToString("C"))</MudTd>
+        </RowTemplate>
+    </MudTable>
+
+    <MudText Typo="Typo.h6" Class="mt-3">Tax: @invoice.TaxRate%</MudText>
+    <MudText Typo="Typo.h6">Discount: @invoice.Discount.ToString("C")</MudText>
+    <MudText Typo="Typo.h5">Total: @invoice.TotalAmount.ToString("C")</MudText>
+}
+
+@code {
+    [Parameter] public int Id { get; set; }
+
+    private InvoiceDTO? invoice;
+
+    protected override async Task OnInitializedAsync()
+    {
+        invoice = await Http.GetFromJsonAsync<InvoiceDTO>($"api/invoice/{Id}");
+    }
+
+    private async Task SendInvoice()
+    {
+        await Http.PostAsJsonAsync($"api/invoice/{Id}/send", new { });
+        await OnInitializedAsync();
+    }
+
+    private async Task MarkPaid()
+    {
+        invoice!.Status = "Paid";
+        await Http.PutAsJsonAsync($"api/invoice/{Id}", invoice);
+        await OnInitializedAsync();
+    }
+
+    private async Task Print()
+    {
+        await JS.InvokeVoidAsync("window.print");
+    }
+}
