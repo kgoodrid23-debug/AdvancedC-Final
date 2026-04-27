@@ -1,0 +1,1234 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{956D783D-D17C-47FB-8EF9-20EFA659F585}|PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.shared\\dtos\\propertydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{956D783D-D17C-47FB-8EF9-20EFA659F585}|PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj|solutionrelative:propertymanagementapp.shared\\dtos\\propertydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{956D783D-D17C-47FB-8EF9-20EFA659F585}|PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.shared\\dtos\\evictionnoticedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{956D783D-D17C-47FB-8EF9-20EFA659F585}|PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj|solutionrelative:propertymanagementapp.shared\\dtos\\evictionnoticedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{956D783D-D17C-47FB-8EF9-20EFA659F585}|PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.shared\\dtos\\evictioncasedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{956D783D-D17C-47FB-8EF9-20EFA659F585}|PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj|solutionrelative:propertymanagementapp.shared\\dtos\\evictioncasedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{956D783D-D17C-47FB-8EF9-20EFA659F585}|PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.shared\\dtos\\invoicelineitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{956D783D-D17C-47FB-8EF9-20EFA659F585}|PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj|solutionrelative:propertymanagementapp.shared\\dtos\\invoicelineitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{956D783D-D17C-47FB-8EF9-20EFA659F585}|PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.shared\\dtos\\invoicedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{956D783D-D17C-47FB-8EF9-20EFA659F585}|PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj|solutionrelative:propertymanagementapp.shared\\dtos\\invoicedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.client\\pages\\invoicing\\detail.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|solutionrelative:propertymanagementapp.client\\pages\\invoicing\\detail.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.client\\pages\\invoicing\\create.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|solutionrelative:propertymanagementapp.client\\pages\\invoicing\\create.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.client\\pages\\invoicing\\edit.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|solutionrelative:propertymanagementapp.client\\pages\\invoicing\\edit.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.client\\pages\\invoicing\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|solutionrelative:propertymanagementapp.client\\pages\\invoicing\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.api\\controllers\\invoicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|solutionrelative:propertymanagementapp.api\\controllers\\invoicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|solutionrelative:propertymanagementapp.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.client\\pages\\maintenance\\worklogentry.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|solutionrelative:propertymanagementapp.client\\pages\\maintenance\\worklogentry.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.client\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|solutionrelative:propertymanagementapp.client\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.client\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|solutionrelative:propertymanagementapp.client\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.api\\controllers\\evictionnoticecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|solutionrelative:propertymanagementapp.api\\controllers\\evictionnoticecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.client\\pages\\evictionprep\\casedetail.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|solutionrelative:propertymanagementapp.client\\pages\\evictionprep\\casedetail.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.api\\models\\communicationlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|solutionrelative:propertymanagementapp.api\\models\\communicationlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.api\\controllers\\communicationlogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|solutionrelative:propertymanagementapp.api\\controllers\\communicationlogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.client\\pages\\evictionprep\\templates.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|solutionrelative:propertymanagementapp.client\\pages\\evictionprep\\templates.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.client\\pages\\evictionprep\\noticeeditor.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|solutionrelative:propertymanagementapp.client\\pages\\evictionprep\\noticeeditor.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.client\\pages\\evictionprep\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|solutionrelative:propertymanagementapp.client\\pages\\evictionprep\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|solutionrelative:propertymanagementapp.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.client\\pages\\maintenance\\detail.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|solutionrelative:propertymanagementapp.client\\pages\\maintenance\\detail.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.client\\pages\\rentcollection\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|solutionrelative:propertymanagementapp.client\\pages\\rentcollection\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.client\\pages\\rentcollection\\detail.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|solutionrelative:propertymanagementapp.client\\pages\\rentcollection\\detail.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.client\\pages\\maintenance\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|solutionrelative:propertymanagementapp.client\\pages\\maintenance\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.client\\pages\\maintenance\\create.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|solutionrelative:propertymanagementapp.client\\pages\\maintenance\\create.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.client\\pages\\rentcollection\\latefeeconfig.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|solutionrelative:propertymanagementapp.client\\pages\\rentcollection\\latefeeconfig.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.client\\pages\\rentrecords\\tenantledger.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|solutionrelative:propertymanagementapp.client\\pages\\rentrecords\\tenantledger.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.client\\pages\\rentrecords\\propertyledger.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|solutionrelative:propertymanagementapp.client\\pages\\rentrecords\\propertyledger.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.client\\pages\\rentrecords\\monthlystatement.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|solutionrelative:propertymanagementapp.client\\pages\\rentrecords\\monthlystatement.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.client\\pages\\rentrecords\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|solutionrelative:propertymanagementapp.client\\pages\\rentrecords\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|solutionrelative:propertymanagementapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.client\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|solutionrelative:propertymanagementapp.client\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.client\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|solutionrelative:propertymanagementapp.client\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.client\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|solutionrelative:propertymanagementapp.client\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{956D783D-D17C-47FB-8EF9-20EFA659F585}|PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.shared\\dtos\\rentscheduledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{956D783D-D17C-47FB-8EF9-20EFA659F585}|PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj|solutionrelative:propertymanagementapp.shared\\dtos\\rentscheduledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.client\\propertymanagementapp.client.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8F86EED3-D1FB-4CA8-809F-AB885A903380}|PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj|solutionrelative:propertymanagementapp.client\\propertymanagementapp.client.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|solutionrelative:propertymanagementapp.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.api\\controllers\\rentpaymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|solutionrelative:propertymanagementapp.api\\controllers\\rentpaymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.api\\controllers\\propertycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|solutionrelative:propertymanagementapp.api\\controllers\\propertycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.api\\controllers\\evictiontemplatecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|solutionrelative:propertymanagementapp.api\\controllers\\evictiontemplatecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.api\\controllers\\invoicelineitemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|solutionrelative:propertymanagementapp.api\\controllers\\invoicelineitemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.api\\controllers\\evictionstepcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|solutionrelative:propertymanagementapp.api\\controllers\\evictionstepcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.api\\controllers\\evictioncasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|solutionrelative:propertymanagementapp.api\\controllers\\evictioncasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.api\\controllers\\worklogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|solutionrelative:propertymanagementapp.api\\controllers\\worklogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.api\\controllers\\tenantscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|solutionrelative:propertymanagementapp.api\\controllers\\tenantscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.api\\controllers\\rentschedulecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|solutionrelative:propertymanagementapp.api\\controllers\\rentschedulecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.api\\controllers\\maintenanceprojectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|solutionrelative:propertymanagementapp.api\\controllers\\maintenanceprojectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.api\\controllers\\latefeepolicycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|solutionrelative:propertymanagementapp.api\\controllers\\latefeepolicycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{956D783D-D17C-47FB-8EF9-20EFA659F585}|PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.shared\\dtos\\tenantdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{956D783D-D17C-47FB-8EF9-20EFA659F585}|PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj|solutionrelative:propertymanagementapp.shared\\dtos\\tenantdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{956D783D-D17C-47FB-8EF9-20EFA659F585}|PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.shared\\dtos\\worklogdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{956D783D-D17C-47FB-8EF9-20EFA659F585}|PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj|solutionrelative:propertymanagementapp.shared\\dtos\\worklogdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{956D783D-D17C-47FB-8EF9-20EFA659F585}|PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.shared\\dtos\\rentpaymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{956D783D-D17C-47FB-8EF9-20EFA659F585}|PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj|solutionrelative:propertymanagementapp.shared\\dtos\\rentpaymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{956D783D-D17C-47FB-8EF9-20EFA659F585}|PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.shared\\dtos\\latefeepolicydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{956D783D-D17C-47FB-8EF9-20EFA659F585}|PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj|solutionrelative:propertymanagementapp.shared\\dtos\\latefeepolicydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{956D783D-D17C-47FB-8EF9-20EFA659F585}|PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.shared\\dtos\\maintenanceprojectdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{956D783D-D17C-47FB-8EF9-20EFA659F585}|PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj|solutionrelative:propertymanagementapp.shared\\dtos\\maintenanceprojectdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{956D783D-D17C-47FB-8EF9-20EFA659F585}|PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.shared\\dtos\\evictiontemplatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{956D783D-D17C-47FB-8EF9-20EFA659F585}|PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj|solutionrelative:propertymanagementapp.shared\\dtos\\evictiontemplatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{956D783D-D17C-47FB-8EF9-20EFA659F585}|PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.shared\\dtos\\evictionstepdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{956D783D-D17C-47FB-8EF9-20EFA659F585}|PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj|solutionrelative:propertymanagementapp.shared\\dtos\\evictionstepdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{956D783D-D17C-47FB-8EF9-20EFA659F585}|PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.shared\\dtos\\communicationlogdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{956D783D-D17C-47FB-8EF9-20EFA659F585}|PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj|solutionrelative:propertymanagementapp.shared\\dtos\\communicationlogdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Migrations\\20260418225423_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PropertyManagementApp.Api\\Migrations\\20260418225423_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|solutionrelative:propertymanagementapp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Migrations\\20260418224735_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PropertyManagementApp.Api\\Migrations\\20260418224735_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.api\\models\\rentschedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|solutionrelative:propertymanagementapp.api\\models\\rentschedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.api\\models\\tenant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|solutionrelative:propertymanagementapp.api\\models\\tenant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.api\\models\\worklog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|solutionrelative:propertymanagementapp.api\\models\\worklog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.api\\models\\rentpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|solutionrelative:propertymanagementapp.api\\models\\rentpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.api\\models\\property.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|solutionrelative:propertymanagementapp.api\\models\\property.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.api\\models\\maintenanceproject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|solutionrelative:propertymanagementapp.api\\models\\maintenanceproject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.api\\models\\latefeepolicy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|solutionrelative:propertymanagementapp.api\\models\\latefeepolicy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.api\\models\\invoicelineitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|solutionrelative:propertymanagementapp.api\\models\\invoicelineitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.api\\models\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|solutionrelative:propertymanagementapp.api\\models\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.api\\models\\evictiontemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|solutionrelative:propertymanagementapp.api\\models\\evictiontemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.api\\models\\evictionstep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|solutionrelative:propertymanagementapp.api\\models\\evictionstep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.api\\models\\evictionnotice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|solutionrelative:propertymanagementapp.api\\models\\evictionnotice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.api\\models\\evictioncase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|solutionrelative:propertymanagementapp.api\\models\\evictioncase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|c:\\users\\kgood\\source\\repos\\propertymanagementapp.client\\propertymanagementapp.api\\migrations\\20260418225700_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E73529B-02D7-4FC6-AF64-2C2024B401F5}|PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj|solutionrelative:propertymanagementapp.api\\migrations\\20260418225700_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "InvoiceDTO.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Shared\\DTOs\\InvoiceDTO.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Shared\\DTOs\\InvoiceDTO.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Shared\\DTOs\\InvoiceDTO.cs",
+              "RelativeToolTip": "PropertyManagementApp.Shared\\DTOs\\InvoiceDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T23:02:14.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "InvoiceLineItemDTO.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Shared\\DTOs\\InvoiceLineItemDTO.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Shared\\DTOs\\InvoiceLineItemDTO.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Shared\\DTOs\\InvoiceLineItemDTO.cs",
+              "RelativeToolTip": "PropertyManagementApp.Shared\\DTOs\\InvoiceLineItemDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T23:01:53.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EvictionCaseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Shared\\DTOs\\EvictionCaseDTO.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Shared\\DTOs\\EvictionCaseDTO.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Shared\\DTOs\\EvictionCaseDTO.cs",
+              "RelativeToolTip": "PropertyManagementApp.Shared\\DTOs\\EvictionCaseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T23:03:10.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EvictionNoticeDTO.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Shared\\DTOs\\EvictionNoticeDTO.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Shared\\DTOs\\EvictionNoticeDTO.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Shared\\DTOs\\EvictionNoticeDTO.cs",
+              "RelativeToolTip": "PropertyManagementApp.Shared\\DTOs\\EvictionNoticeDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T23:02:56.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PropertyDTO.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Shared\\DTOs\\PropertyDTO.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Shared\\DTOs\\PropertyDTO.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Shared\\DTOs\\PropertyDTO.cs",
+              "RelativeToolTip": "PropertyManagementApp.Shared\\DTOs\\PropertyDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T23:00:55.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Detail.razor",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\Invoicing\\Detail.razor",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Client\\Pages\\Invoicing\\Detail.razor",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\Invoicing\\Detail.razor",
+              "RelativeToolTip": "PropertyManagementApp.Client\\Pages\\Invoicing\\Detail.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T23:50:00.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Edit.razor",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\Invoicing\\Edit.razor",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Client\\Pages\\Invoicing\\Edit.razor",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\Invoicing\\Edit.razor",
+              "RelativeToolTip": "PropertyManagementApp.Client\\Pages\\Invoicing\\Edit.razor",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T23:50:19.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Create.razor",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\Invoicing\\Create.razor",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Client\\Pages\\Invoicing\\Create.razor",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\Invoicing\\Create.razor",
+              "RelativeToolTip": "PropertyManagementApp.Client\\Pages\\Invoicing\\Create.razor",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAEkAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T23:50:09.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.razor",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\Invoicing\\Index.razor",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Client\\Pages\\Invoicing\\Index.razor",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\Invoicing\\Index.razor",
+              "RelativeToolTip": "PropertyManagementApp.Client\\Pages\\Invoicing\\Index.razor",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAD0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T23:49:52.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.razor",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\EvictionPrep\\Index.razor",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Client\\Pages\\EvictionPrep\\Index.razor",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\EvictionPrep\\Index.razor",
+              "RelativeToolTip": "PropertyManagementApp.Client\\Pages\\EvictionPrep\\Index.razor",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAFYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T23:50:38.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EvictionNoticeController.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Controllers\\EvictionNoticeController.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Api\\Controllers\\EvictionNoticeController.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Controllers\\EvictionNoticeController.cs",
+              "RelativeToolTip": "PropertyManagementApp.Api\\Controllers\\EvictionNoticeController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAhwEcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T23:24:52.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "InvoiceController.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Controllers\\InvoiceController.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Api\\Controllers\\InvoiceController.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Controllers\\InvoiceController.cs",
+              "RelativeToolTip": "PropertyManagementApp.Api\\Controllers\\InvoiceController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T23:24:02.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Api\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "PropertyManagementApp.Api\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T22:52:31.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CommunicationLogController.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Controllers\\CommunicationLogController.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Api\\Controllers\\CommunicationLogController.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Controllers\\CommunicationLogController.cs",
+              "RelativeToolTip": "PropertyManagementApp.Api\\Controllers\\CommunicationLogController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T23:25:27.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "WorkLogEntry.razor",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\Maintenance\\WorkLogEntry.razor",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Client\\Pages\\Maintenance\\WorkLogEntry.razor",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\Maintenance\\WorkLogEntry.razor",
+              "RelativeToolTip": "PropertyManagementApp.Client\\Pages\\Maintenance\\WorkLogEntry.razor",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAADMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T23:49:14.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Client\\Layout\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "PropertyManagementApp.Client\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-19T19:19:14.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Client\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "PropertyManagementApp.Client\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-19T21:03:51.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "NoticeEditor.razor",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\EvictionPrep\\NoticeEditor.razor",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Client\\Pages\\EvictionPrep\\NoticeEditor.razor",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\EvictionPrep\\NoticeEditor.razor",
+              "RelativeToolTip": "PropertyManagementApp.Client\\Pages\\EvictionPrep\\NoticeEditor.razor",
+              "ViewState": "AgIAABgAAAAAAAAAAAAmwEMAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T23:51:03.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CaseDetail.razor",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\EvictionPrep\\CaseDetail.razor",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Client\\Pages\\EvictionPrep\\CaseDetail.razor",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\EvictionPrep\\CaseDetail.razor",
+              "RelativeToolTip": "PropertyManagementApp.Client\\Pages\\EvictionPrep\\CaseDetail.razor",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAEoAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T23:50:49.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CommunicationLog.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Models\\CommunicationLog.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Api\\Models\\CommunicationLog.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Models\\CommunicationLog.cs",
+              "RelativeToolTip": "PropertyManagementApp.Api\\Models\\CommunicationLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T22:39:51.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Templates.razor",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\EvictionPrep\\Templates.razor",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Client\\Pages\\EvictionPrep\\Templates.razor",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\EvictionPrep\\Templates.razor",
+              "RelativeToolTip": "PropertyManagementApp.Client\\Pages\\EvictionPrep\\Templates.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T23:51:16.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Program.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Client\\Program.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Program.cs",
+              "RelativeToolTip": "PropertyManagementApp.Client\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T19:09:02.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.razor",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\RentCollection\\Index.razor",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Client\\Pages\\RentCollection\\Index.razor",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\RentCollection\\Index.razor",
+              "RelativeToolTip": "PropertyManagementApp.Client\\Pages\\RentCollection\\Index.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T23:46:39.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Index.razor",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\Maintenance\\Index.razor",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Client\\Pages\\Maintenance\\Index.razor",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\Maintenance\\Index.razor",
+              "RelativeToolTip": "PropertyManagementApp.Client\\Pages\\Maintenance\\Index.razor",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAmwDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T23:48:29.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Detail.razor",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\Maintenance\\Detail.razor",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Client\\Pages\\Maintenance\\Detail.razor",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\Maintenance\\Detail.razor",
+              "RelativeToolTip": "PropertyManagementApp.Client\\Pages\\Maintenance\\Detail.razor",
+              "ViewState": "AgIAACMAAAAAAAAAAAAmwEwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T23:48:44.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Create.razor",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\Maintenance\\Create.razor",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Client\\Pages\\Maintenance\\Create.razor",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\Maintenance\\Create.razor",
+              "RelativeToolTip": "PropertyManagementApp.Client\\Pages\\Maintenance\\Create.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T23:48:52.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Detail.razor",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\RentCollection\\Detail.razor",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Client\\Pages\\RentCollection\\Detail.razor",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\RentCollection\\Detail.razor",
+              "RelativeToolTip": "PropertyManagementApp.Client\\Pages\\RentCollection\\Detail.razor",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAAKwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T23:46:52.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "LateFeeConfig.razor",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\RentCollection\\LateFeeConfig.razor",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Client\\Pages\\RentCollection\\LateFeeConfig.razor",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\RentCollection\\LateFeeConfig.razor",
+              "RelativeToolTip": "PropertyManagementApp.Client\\Pages\\RentCollection\\LateFeeConfig.razor",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAmwDcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T23:47:08.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "TenantLedger.razor",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\RentRecords\\TenantLedger.razor",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Client\\Pages\\RentRecords\\TenantLedger.razor",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\RentRecords\\TenantLedger.razor",
+              "RelativeToolTip": "PropertyManagementApp.Client\\Pages\\RentRecords\\TenantLedger.razor",
+              "ViewState": "AgIAACMAAAAAAAAAAAAmwEwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T23:47:41.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "PropertyLedger.razor",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\RentRecords\\PropertyLedger.razor",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Client\\Pages\\RentRecords\\PropertyLedger.razor",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\RentRecords\\PropertyLedger.razor",
+              "RelativeToolTip": "PropertyManagementApp.Client\\Pages\\RentRecords\\PropertyLedger.razor",
+              "ViewState": "AgIAABEAAAAAAAAAAAAmwDoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T23:47:58.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "MonthlyStatement.razor",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\RentRecords\\MonthlyStatement.razor",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Client\\Pages\\RentRecords\\MonthlyStatement.razor",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\RentRecords\\MonthlyStatement.razor",
+              "RelativeToolTip": "PropertyManagementApp.Client\\Pages\\RentRecords\\MonthlyStatement.razor",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAmwDYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T23:48:13.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Index.razor",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\RentRecords\\Index.razor",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Client\\Pages\\RentRecords\\Index.razor",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Pages\\RentRecords\\Index.razor",
+              "RelativeToolTip": "PropertyManagementApp.Client\\Pages\\RentRecords\\Index.razor",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAmwC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-18T23:47:24.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Program.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Program.cs",
+              "RelativeToolTip": "PropertyManagementApp.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T22:31:19.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Client\\wwwroot\\index.html",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\wwwroot\\index.html",
+              "RelativeToolTip": "PropertyManagementApp.Client\\wwwroot\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-04-19T19:16:52.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\_Imports.razor",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Client\\_Imports.razor",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\_Imports.razor",
+              "RelativeToolTip": "PropertyManagementApp.Client\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-19T19:18:06.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Client\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\Properties\\launchSettings.json",
+              "RelativeToolTip": "PropertyManagementApp.Client\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-19T19:27:25.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "RentScheduleDTO.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Shared\\DTOs\\RentScheduleDTO.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Shared\\DTOs\\RentScheduleDTO.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Shared\\DTOs\\RentScheduleDTO.cs",
+              "RelativeToolTip": "PropertyManagementApp.Shared\\DTOs\\RentScheduleDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T23:00:33.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "PropertyManagementApp.Client.csproj",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj",
+              "RelativeToolTip": "PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-18T23:41:55.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "PropertyController.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Controllers\\PropertyController.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Api\\Controllers\\PropertyController.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Controllers\\PropertyController.cs",
+              "RelativeToolTip": "PropertyManagementApp.Api\\Controllers\\PropertyController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T23:21:14.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "RentPaymentController.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Controllers\\RentPaymentController.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Api\\Controllers\\RentPaymentController.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Controllers\\RentPaymentController.cs",
+              "RelativeToolTip": "PropertyManagementApp.Api\\Controllers\\RentPaymentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T23:22:42.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "PropertyManagementApp.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-18T23:34:13.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "EvictionTemplateController.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Controllers\\EvictionTemplateController.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Api\\Controllers\\EvictionTemplateController.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Controllers\\EvictionTemplateController.cs",
+              "RelativeToolTip": "PropertyManagementApp.Api\\Controllers\\EvictionTemplateController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T23:24:21.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "InvoiceLineItemController.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Controllers\\InvoiceLineItemController.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Api\\Controllers\\InvoiceLineItemController.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Controllers\\InvoiceLineItemController.cs",
+              "RelativeToolTip": "PropertyManagementApp.Api\\Controllers\\InvoiceLineItemController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T23:23:48.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "EvictionStepController.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Controllers\\EvictionStepController.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Api\\Controllers\\EvictionStepController.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Controllers\\EvictionStepController.cs",
+              "RelativeToolTip": "PropertyManagementApp.Api\\Controllers\\EvictionStepController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T23:24:37.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "EvictionCaseController.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Controllers\\EvictionCaseController.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Api\\Controllers\\EvictionCaseController.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Controllers\\EvictionCaseController.cs",
+              "RelativeToolTip": "PropertyManagementApp.Api\\Controllers\\EvictionCaseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T23:25:05.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "WorkLogController.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Controllers\\WorkLogController.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Api\\Controllers\\WorkLogController.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Controllers\\WorkLogController.cs",
+              "RelativeToolTip": "PropertyManagementApp.Api\\Controllers\\WorkLogController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T23:21:41.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "TenantsController.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Controllers\\TenantsController.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Api\\Controllers\\TenantsController.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Controllers\\TenantsController.cs",
+              "RelativeToolTip": "PropertyManagementApp.Api\\Controllers\\TenantsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T23:11:58.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "RentScheduleController.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Controllers\\RentScheduleController.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Api\\Controllers\\RentScheduleController.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Controllers\\RentScheduleController.cs",
+              "RelativeToolTip": "PropertyManagementApp.Api\\Controllers\\RentScheduleController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T23:22:24.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "MaintenanceProjectController.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Controllers\\MaintenanceProjectController.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Api\\Controllers\\MaintenanceProjectController.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Controllers\\MaintenanceProjectController.cs",
+              "RelativeToolTip": "PropertyManagementApp.Api\\Controllers\\MaintenanceProjectController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T23:23:03.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "LateFeePolicyController.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Controllers\\LateFeePolicyController.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Api\\Controllers\\LateFeePolicyController.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Controllers\\LateFeePolicyController.cs",
+              "RelativeToolTip": "PropertyManagementApp.Api\\Controllers\\LateFeePolicyController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T23:23:27.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "RentPaymentDTO.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Shared\\DTOs\\RentPaymentDTO.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Shared\\DTOs\\RentPaymentDTO.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Shared\\DTOs\\RentPaymentDTO.cs",
+              "RelativeToolTip": "PropertyManagementApp.Shared\\DTOs\\RentPaymentDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T23:00:43.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "TenantDTO.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Shared\\DTOs\\TenantDTO.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Shared\\DTOs\\TenantDTO.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Shared\\DTOs\\TenantDTO.cs",
+              "RelativeToolTip": "PropertyManagementApp.Shared\\DTOs\\TenantDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T22:59:59.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "WorkLogDTO.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Shared\\DTOs\\WorkLogDTO.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Shared\\DTOs\\WorkLogDTO.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Shared\\DTOs\\WorkLogDTO.cs",
+              "RelativeToolTip": "PropertyManagementApp.Shared\\DTOs\\WorkLogDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T23:00:20.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "LateFeePolicyDTO.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Shared\\DTOs\\LateFeePolicyDTO.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Shared\\DTOs\\LateFeePolicyDTO.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Shared\\DTOs\\LateFeePolicyDTO.cs",
+              "RelativeToolTip": "PropertyManagementApp.Shared\\DTOs\\LateFeePolicyDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T23:01:34.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "MaintenanceProjectDTO.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Shared\\DTOs\\MaintenanceProjectDTO.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Shared\\DTOs\\MaintenanceProjectDTO.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Shared\\DTOs\\MaintenanceProjectDTO.cs",
+              "RelativeToolTip": "PropertyManagementApp.Shared\\DTOs\\MaintenanceProjectDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T23:01:21.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "EvictionTemplateDTO.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Shared\\DTOs\\EvictionTemplateDTO.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Shared\\DTOs\\EvictionTemplateDTO.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Shared\\DTOs\\EvictionTemplateDTO.cs",
+              "RelativeToolTip": "PropertyManagementApp.Shared\\DTOs\\EvictionTemplateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T23:02:29.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "EvictionStepDTO.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Shared\\DTOs\\EvictionStepDTO.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Shared\\DTOs\\EvictionStepDTO.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Shared\\DTOs\\EvictionStepDTO.cs",
+              "RelativeToolTip": "PropertyManagementApp.Shared\\DTOs\\EvictionStepDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T23:02:43.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "CommunicationLogDTO.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Shared\\DTOs\\CommunicationLogDTO.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Shared\\DTOs\\CommunicationLogDTO.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Shared\\DTOs\\CommunicationLogDTO.cs",
+              "RelativeToolTip": "PropertyManagementApp.Shared\\DTOs\\CommunicationLogDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T23:03:23.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "20260418225700_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Migrations\\20260418225700_InitialCreate.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Api\\Migrations\\20260418225700_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Migrations\\20260418225700_InitialCreate.cs",
+              "RelativeToolTip": "PropertyManagementApp.Api\\Migrations\\20260418225700_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T22:57:01.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "20260418225423_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Migrations\\20260418225423_InitialCreate.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Api\\Migrations\\20260418225423_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Migrations\\20260418225423_InitialCreate.cs",
+              "RelativeToolTip": "PropertyManagementApp.Api\\Migrations\\20260418225423_InitialCreate.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T22:54:23.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\appsettings.json",
+              "RelativeToolTip": "PropertyManagementApp.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-18T22:49:16.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "20260418224735_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Migrations\\20260418224735_InitialCreate.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Api\\Migrations\\20260418224735_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Migrations\\20260418224735_InitialCreate.cs",
+              "RelativeToolTip": "PropertyManagementApp.Api\\Migrations\\20260418224735_InitialCreate.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T22:47:36.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "WorkLog.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Models\\WorkLog.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Api\\Models\\WorkLog.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Models\\WorkLog.cs",
+              "RelativeToolTip": "PropertyManagementApp.Api\\Models\\WorkLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA+wAUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T22:41:03.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Tenant.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Models\\Tenant.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Api\\Models\\Tenant.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Models\\Tenant.cs",
+              "RelativeToolTip": "PropertyManagementApp.Api\\Models\\Tenant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T22:41:00.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "RentSchedule.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Models\\RentSchedule.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Api\\Models\\RentSchedule.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Models\\RentSchedule.cs",
+              "RelativeToolTip": "PropertyManagementApp.Api\\Models\\RentSchedule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T22:40:51.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "RentPayment.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Models\\RentPayment.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Api\\Models\\RentPayment.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Models\\RentPayment.cs",
+              "RelativeToolTip": "PropertyManagementApp.Api\\Models\\RentPayment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T22:40:46.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "Property.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Models\\Property.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Api\\Models\\Property.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Models\\Property.cs",
+              "RelativeToolTip": "PropertyManagementApp.Api\\Models\\Property.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T22:40:43.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "MaintenanceProject.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Models\\MaintenanceProject.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Api\\Models\\MaintenanceProject.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Models\\MaintenanceProject.cs",
+              "RelativeToolTip": "PropertyManagementApp.Api\\Models\\MaintenanceProject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T22:40:38.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "LateFeePolicy.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Models\\LateFeePolicy.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Api\\Models\\LateFeePolicy.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Models\\LateFeePolicy.cs",
+              "RelativeToolTip": "PropertyManagementApp.Api\\Models\\LateFeePolicy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T22:40:33.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "InvoiceLineItem.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Models\\InvoiceLineItem.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Api\\Models\\InvoiceLineItem.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Models\\InvoiceLineItem.cs",
+              "RelativeToolTip": "PropertyManagementApp.Api\\Models\\InvoiceLineItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T22:40:26.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "Invoice.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Models\\Invoice.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Api\\Models\\Invoice.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Models\\Invoice.cs",
+              "RelativeToolTip": "PropertyManagementApp.Api\\Models\\Invoice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T22:40:05.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "EvictionTemplate.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Models\\EvictionTemplate.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Api\\Models\\EvictionTemplate.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Models\\EvictionTemplate.cs",
+              "RelativeToolTip": "PropertyManagementApp.Api\\Models\\EvictionTemplate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA+wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T22:40:03.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "EvictionStep.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Models\\EvictionStep.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Api\\Models\\EvictionStep.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Models\\EvictionStep.cs",
+              "RelativeToolTip": "PropertyManagementApp.Api\\Models\\EvictionStep.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA+wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T22:40:01.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "EvictionNotice.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Models\\EvictionNotice.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Api\\Models\\EvictionNotice.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Models\\EvictionNotice.cs",
+              "RelativeToolTip": "PropertyManagementApp.Api\\Models\\EvictionNotice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA+wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T22:39:58.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "EvictionCase.cs",
+              "DocumentMoniker": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Models\\EvictionCase.cs",
+              "RelativeDocumentMoniker": "PropertyManagementApp.Api\\Models\\EvictionCase.cs",
+              "ToolTip": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Api\\Models\\EvictionCase.cs",
+              "RelativeToolTip": "PropertyManagementApp.Api\\Models\\EvictionCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T22:39:55.487Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

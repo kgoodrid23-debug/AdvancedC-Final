@@ -1,0 +1,55 @@
+﻿@page "/rent-records/statement/{Id:int}"
+@using PropertyManagementApp.Shared.DTOs
+@inject HttpClient Http
+@inject IJSRuntime JS
+
+<PageTitle>Monthly Statement</PageTitle>
+
+@if (tenant == null)
+{
+    <MudProgressCircular Indeterminate="true" />
+}
+else
+{
+    <MudButton Variant="Variant.Filled" Color="Color.Primary" OnClick="Print" Class="mb-4 no-print">Print Statement</MudButton>
+
+    <div class="statement">
+        <MudText Typo="Typo.h5">Monthly Statement</MudText>
+        <MudText>Tenant: @tenant.FirstName @tenant.LastName</MudText>
+        <MudText>Unit: @tenant.Unit</MudText>
+        <MudDivider Class="my-3" />
+
+        <MudTable Items="schedules" Striped="true">
+            <HeaderContent>
+                <MudTh>Due Date</MudTh>
+                <MudTh>Base Rent</MudTh>
+                <MudTh>Late Fee</MudTh>
+                <MudTh>Status</MudTh>
+            </HeaderContent>
+            <RowTemplate>
+                <MudTd>@context.DueDate.ToShortDateString()</MudTd>
+                <MudTd>@context.BaseRent.ToString("C")</MudTd>
+                <MudTd>@context.LateFee.ToString("C")</MudTd>
+                <MudTd>@context.Status</MudTd>
+            </RowTemplate>
+        </MudTable>
+    </div>
+}
+
+@code {
+    [Parameter] public int Id { get; set; }
+
+    private TenantDTO? tenant;
+    private List<RentScheduleDTO> schedules = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        tenant = await Http.GetFromJsonAsync<TenantDTO>($"api/tenants/{Id}");
+        schedules = await Http.GetFromJsonAsync<List<RentScheduleDTO>>($"api/rentschedules?tenantId={Id}") ?? new();
+    }
+
+    private async Task Print()
+    {
+        await JS.InvokeVoidAsync("window.print");
+    }
+}

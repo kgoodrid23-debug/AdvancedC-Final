@@ -1,0 +1,43 @@
+﻿@page "/invoicing/{Id:int}/edit"
+@using PropertyManagementApp.Shared.DTOs
+@inject HttpClient Http
+@inject NavigationManager Nav
+
+<PageTitle>Edit Invoice</PageTitle>
+<MudText Typo="Typo.h4" Class="mb-4">Edit Invoice</MudText>
+
+@if (invoice == null)
+{
+    <MudProgressCircular Indeterminate="true" />
+}
+else
+{
+    <MudCard Style="max-width: 600px;">
+        <MudCardContent>
+            <MudNumericField @bind-Value="invoice.TaxRate" Label="Tax Rate %" Class="mb-3" />
+            <MudNumericField @bind-Value="invoice.Discount" Label="Discount" Format="C" Class="mb-3" />
+            <MudTextField @bind-Value="invoice.Notes" Label="Notes" Lines="3" Class="mb-3" />
+        </MudCardContent>
+        <MudCardActions>
+            <MudButton Variant="Variant.Filled" Color="Color.Primary" OnClick="Save">Save Changes</MudButton>
+            <MudButton OnClick="@(() => Nav.NavigateTo($"/invoicing/{Id}"))">Cancel</MudButton>
+        </MudCardActions>
+    </MudCard>
+}
+
+@code {
+    [Parameter] public int Id { get; set; }
+
+    private InvoiceDTO? invoice;
+
+    protected override async Task OnInitializedAsync()
+    {
+        invoice = await Http.GetFromJsonAsync<InvoiceDTO>($"api/invoice/{Id}");
+    }
+
+    private async Task Save()
+    {
+        await Http.PutAsJsonAsync($"api/invoice/{Id}", invoice);
+        Nav.NavigateTo($"/invoicing/{Id}");
+    }
+}

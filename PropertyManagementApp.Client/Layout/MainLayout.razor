@@ -1,0 +1,35 @@
+﻿@inherits LayoutComponentBase
+
+<MudThemeProvider />
+<MudPopoverProvider />
+<MudDialogProvider />
+<MudSnackbarProvider />
+
+<MudLayout>
+    <MudAppBar Elevation="1">
+        <MudIconButton Icon="@Icons.Material.Filled.Menu" Color="Color.Inherit" Edge="Edge.Start"
+                       OnClick="@(() => drawerOpen = !drawerOpen)" />
+        <MudText Typo="Typo.h6">Property Management App</MudText>
+    </MudAppBar>
+    <MudDrawer @bind-Open="drawerOpen" Elevation="2">
+        <MudNavMenu>
+            <MudNavLink Href="/rent-collection" Icon="@Icons.Material.Filled.AttachMoney">Rent Collection</MudNavLink>
+            <MudNavLink Href="/rent-collection/latefee" Icon="@Icons.Material.Filled.AttachMoney">Rent Collection Late Fees</MudNavLink>
+            <MudNavLink Href="/rent-records" Icon="@Icons.Material.Filled.Summarize">Rent Records</MudNavLink>
+            <MudNavLink Href="/maintenance" Icon="@Icons.Material.Filled.Build">Maintenance</MudNavLink>
+            <MudNavLink Href="/invoicing" Icon="@Icons.Material.Filled.Receipt">Invoicing</MudNavLink>
+            <MudNavLink Href="/eviction-prep" Icon="@Icons.Material.Filled.Gavel">Eviction Prep</MudNavLink>
+            <MudNavLink Href="/eviction-prep/templates" Icon="@Icons.Material.Filled.Gavel">Eviction Prep Templates</MudNavLink>
+
+        </MudNavMenu>
+    </MudDrawer>
+    <MudMainContent>
+        <MudContainer MaxWidth="MaxWidth.ExtraLarge" Class="mt-4">
+            @Body
+        </MudContainer>
+    </MudMainContent>
+</MudLayout>
+
+@code {
+    private bool drawerOpen = true;
+}

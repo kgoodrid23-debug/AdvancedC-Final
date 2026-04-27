@@ -1,0 +1,173 @@
+﻿@page "/rent-collection/{Id:int}"
+@using PropertyManagementApp.Shared.DTOs
+@inject HttpClient Http
+@inject NavigationManager Nav
+
+<PageTitle>Tenant Detail</PageTitle>
+
+@if (schedule == null)
+{
+    <MudProgressCircular Indeterminate="true" />
+}
+else
+{
+    <MudText Typo="Typo.h4" Class="mb-4">@schedule.TenantName</MudText>
+
+    <MudGrid>
+        <MudItem xs="12" md="6">
+            <MudCard>
+                <MudCardHeader>
+                    <CardHeaderContent>
+                        <MudText Typo="Typo.h6">Rent Details</MudText>
+                    </CardHeaderContent>
+                </MudCardHeader>
+                <MudCardContent>
+                    <MudText>Property: @schedule.PropertyAddress</MudText>
+                    <MudText>Unit: @schedule.Unit</MudText>
+                    <MudText>Base Rent: @schedule.BaseRent.ToString("C")</MudText>
+                    <MudText>Due Date: @schedule.DueDate.ToShortDateString()</MudText>
+                    <MudText>Status: @schedule.Status</MudText>
+                    <MudText>Late Fee: @schedule.LateFee.ToString("C")</MudText>
+                </MudCardContent>
+                <MudCardActions>
+                    <MudButton Variant="Variant.Filled" Color="Color.Success" OnClick="OpenMarkPaidDialog">Mark Paid</MudButton>
+                    <MudButton Variant="Variant.Filled" Color="Color.Warning" OnClick="ApplyLateFee">Apply Late Fee</MudButton>
+                </MudCardActions>
+            </MudCard>
+        </MudItem>
+
+        <MudItem xs="12" md="6">
+            <MudCard>
+                <MudCardHeader>
+                    <CardHeaderContent>
+                        <MudText Typo="Typo.h6">Chase Actions</MudText>
+                    </CardHeaderContent>
+                </MudCardHeader>
+                <MudCardContent>
+                    <MudButton FullWidth="true" Variant="Variant.Outlined" Color="Color.Primary" Class="mb-2"
+                               OnClick="@(() => SendReminder("SMS", "Day 1 reminder sent"))">
+                        Day 1 — Send Reminder Text
+                    </MudButton>
+                    <MudButton FullWidth="true" Variant="Variant.Outlined" Color="Color.Warning" Class="mb-2"
+                               OnClick="@(() => SendReminder("Email", "Late notice sent"))">
+                        Day 3 — Send Late Notice
+                    </MudButton>
+                    <MudButton FullWidth="true" Variant="Variant.Outlined" Color="Color.Error"
+                               OnClick="@(() => SendReminder("Email", "Final notice sent"))">
+                        Final — Send Final Notice
+                    </MudButton>
+                </MudCardContent>
+            </MudCard>
+        </MudItem>
+
+        <MudItem xs="12">
+            <MudCard>
+                <MudCardHeader>
+                    <CardHeaderContent>
+                        <MudText Typo="Typo.h6">Communication Log</MudText>
+                    </CardHeaderContent>
+                </MudCardHeader>
+                <MudCardContent>
+                    @if (communications == null)
+                    {
+                        <MudProgressCircular Indeterminate="true" />
+                    }
+                    else if (!communications.Any())
+                    {
+                        <MudText>No communications logged yet.</MudText>
+                    }
+                    else
+                    {
+                        <MudTimeline>
+                            @foreach (var log in communications)
+                            {
+                                <MudTimelineItem>
+                                    <MudText Typo="Typo.subtitle2">@log.Type — @log.SentAt.ToShortDateString()</MudText>
+                                    <MudText>@log.Message</MudText>
+                                </MudTimelineItem>
+                            }
+                        </MudTimeline>
+                    }
+                </MudCardContent>
+            </MudCard>
+        </MudItem>
+    </MudGrid>
+
+    <MudDialog @bind-Visible="markPaidVisible">
+        <TitleContent>Mark Payment</TitleContent>
+        <DialogContent>
+            <MudNumericField @bind-Value="paymentAmount" Label="Amount Paid" Format="C" />
+            <MudSelect @bind-Value="paymentMethod" Label="Payment Method">
+                <MudSelectItem Value="@("ACH")">ACH</MudSelectItem>
+                <MudSelectItem Value="@("Card")">Card</MudSelectItem>
+                <MudSelectItem Value="@("Check")">Check</MudSelectItem>
+                <MudSelectItem Value="@("Cash")">Cash</MudSelectItem>
+            </MudSelect>
+            <MudTextField @bind-Value="transactionRef" Label="Transaction Reference" />
+        </DialogContent>
+        <DialogActions>
+            <MudButton OnClick="@(() => markPaidVisible = false)">Cancel</MudButton>
+            <MudButton Color="Color.Success" OnClick="MarkPaid">Confirm</MudButton>
+        </DialogActions>
+    </MudDialog>
+}
+
+@code {
+    [Parameter] public int Id { get; set; }
+
+    private RentScheduleDTO? schedule;
+    private List<CommunicationLogDTO>? communications;
+    private bool markPaidVisible = false;
+    private decimal paymentAmount;
+    private string paymentMethod = "ACH";
+    private string transactionRef = string.Empty;
+
+    protected override async Task OnInitializedAsync()
+    {
+        schedule = await Http.GetFromJsonAsync<RentScheduleDTO>($"api/rentschedules/{Id}");
+        communications = await Http.GetFromJsonAsync<List<CommunicationLogDTO>>($"api/communicationlogs?tenantId={schedule?.TenantId}");
+        paymentAmount = schedule?.BaseRent ?? 0;
+    }
+
+    private void OpenMarkPaidDialog() => markPaidVisible = true;
+
+    private async Task MarkPaid()
+    {
+        var payment = new RentPaymentDTO
+        {
+            TenantId = schedule!.TenantId,
+            RentScheduleId = schedule.Id,
+            Amount = paymentAmount,
+            PaymentDate = DateTime.Now,
+            PaymentMethod = paymentMethod,
+            TransactionReference = transactionRef
+        };
+
+        await Http.PostAsJsonAsync("api/rentpayments", payment);
+
+        schedule.Status = "Paid";
+        await Http.PutAsJsonAsync($"api/rentschedules/{Id}", schedule);
+
+        markPaidVisible = false;
+        await OnInitializedAsync();
+    }
+
+    private async Task ApplyLateFee()
+    {
+        await Http.PostAsJsonAsync($"api/rentschedules/{Id}/apply-late-fee", new { });
+        await OnInitializedAsync();
+    }
+
+    private async Task SendReminder(string type, string message)
+    {
+        var log = new CommunicationLogDTO
+        {
+            TenantId = schedule!.TenantId,
+            Type = type,
+            Message = message,
+            SentBy = "System"
+        };
+        await Http.PostAsJsonAsync("api/communicationlogs", log);
+        await OnInitializedAsync();
+    }
+}

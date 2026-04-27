@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "PropertyManagementApp.Api\\PropertyManagementApp.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

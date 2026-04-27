@@ -1,0 +1,56 @@
+﻿@page "/rent-collection/latefee"
+@using PropertyManagementApp.Shared.DTOs
+@inject HttpClient Http
+
+<PageTitle>Late Fee Configuration</PageTitle>
+<MudText Typo="Typo.h4" Class="mb-4">Late Fee Policy</MudText>
+
+@if (policy == null)
+{
+    <MudProgressCircular Indeterminate="true" />
+}
+else
+{
+    <MudCard Style="max-width: 500px;">
+        <MudCardContent>
+            <MudNumericField @bind-Value="policy.GracePeriodDays" Label="Grace Period Days" Min="0" />
+            <MudSelect @bind-Value="policy.FeeType" Label="Fee Type" Class="mt-3">
+                <MudSelectItem Value="@("Flat")">Flat Amount</MudSelectItem>
+                <MudSelectItem Value="@("Percentage")">Percentage</MudSelectItem>
+            </MudSelect>
+            <MudNumericField @bind-Value="policy.FeeValue" Label="Fee Value" Class="mt-3" />
+            <MudSwitch @bind-Value="policy.PerDayAccrual" Label="Per Day Accrual" Class="mt-3" />
+        </MudCardContent>
+        <MudCardActions>
+            <MudButton Variant="Variant.Filled" Color="Color.Primary" OnClick="Save">Save Policy</MudButton>
+        </MudCardActions>
+    </MudCard>
+
+    @if (saved)
+    {
+        <MudAlert Severity="Severity.Success" Class="mt-3">Policy saved successfully!</MudAlert>
+    }
+}
+
+@code {
+    private LateFeePoilcyDTO? policy;
+    private bool saved = false;
+
+    protected override async Task OnInitializedAsync()
+    {
+        var policies = await Http.GetFromJsonAsync<List<LateFeePoilcyDTO>>("api/latefeepolicies");
+        policy = policies?.FirstOrDefault() ?? new LateFeePoilcyDTO
+        {
+            GracePeriodDays = 3,
+            FeeType = "Flat",
+            FeeValue = 50,
+            PerDayAccrual = false
+        };
+    }
+
+    private async Task Save()
+    {
+        await Http.PutAsJsonAsync($"api/latefeepolicies/{policy!.Id}", policy);
+        saved = true;
+    }
+}

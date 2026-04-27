@@ -1,0 +1,77 @@
+﻿@page "/rent-records/tenant/{Id:int}"
+@using PropertyManagementApp.Shared.DTOs
+@inject HttpClient Http
+
+<PageTitle>Tenant Ledger</PageTitle>
+
+@if (tenant == null)
+{
+    <MudProgressCircular Indeterminate="true" />
+}
+else
+{
+    <MudText Typo="Typo.h4" Class="mb-4">@tenant.FirstName @tenant.LastName — Ledger</MudText>
+
+    <MudTable Items="ledgerRows" Striped="true" Bordered="true">
+        <HeaderContent>
+            <MudTh>Date</MudTh>
+            <MudTh>Description</MudTh>
+            <MudTh>Charge</MudTh>
+            <MudTh>Payment</MudTh>
+            <MudTh>Balance</MudTh>
+        </HeaderContent>
+        <RowTemplate>
+            <MudTd>@context.Date.ToShortDateString()</MudTd>
+            <MudTd>@context.Description</MudTd>
+            <MudTd>@(context.Charge > 0 ? context.Charge.ToString("C") : "")</MudTd>
+            <MudTd>@(context.Payment > 0 ? context.Payment.ToString("C") : "")</MudTd>
+            <MudTd>@context.Balance.ToString("C")</MudTd>
+        </RowTemplate>
+    </MudTable>
+}
+
+@code {
+    [Parameter] public int Id { get; set; }
+
+    private TenantDTO? tenant;
+    private List<LedgerRow> ledgerRows = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        tenant = await Http.GetFromJsonAsync<TenantDTO>($"api/tenants/{Id}");
+        var schedules = await Http.GetFromJsonAsync<List<RentScheduleDTO>>($"api/rentschedules?tenantId={Id}");
+        var payments = await Http.GetFromJsonAsync<List<RentPaymentDTO>>($"api/rentpayments?tenantId={Id}");
+
+        decimal balance = 0;
+        var rows = new List<LedgerRow>();
+
+        foreach (var s in schedules ?? new())
+        {
+            balance += s.BaseRent;
+            rows.Add(new LedgerRow { Date = s.DueDate, Description = "Monthly Rent", Charge = s.BaseRent, Balance = balance });
+
+            if (s.LateFee > 0)
+            {
+                balance += s.LateFee;
+                rows.Add(new LedgerRow { Date = s.DueDate, Description = "Late Fee", Charge = s.LateFee, Balance = balance });
+            }
+        }
+
+        foreach (var p in payments ?? new())
+        {
+            balance -= p.Amount;
+            rows.Add(new LedgerRow { Date = p.PaymentDate, Description = $"Payment - {p.PaymentMethod}", Payment = p.Amount, Balance = balance });
+        }
+
+        ledgerRows = rows.OrderBy(r => r.Date).ToList();
+    }
+
+    private class LedgerRow
+    {
+        public DateTime Date { get; set; }
+        public string Description { get; set; } = string.Empty;
+        public decimal Charge { get; set; }
+        public decimal Payment { get; set; }
+        public decimal Balance { get; set; }
+    }
+}

@@ -1,0 +1,41 @@
+﻿@page "/maintenance/create"
+@using PropertyManagementApp.Shared.DTOs
+@inject HttpClient Http
+@inject NavigationManager Nav
+
+<PageTitle>New Maintenance Project</PageTitle>
+<MudText Typo="Typo.h4" Class="mb-4">New Maintenance Project</MudText>
+
+<MudCard Style="max-width: 600px;">
+    <MudCardContent>
+        <MudTextField @bind-Value="project.Title" Label="Project Title" Class="mb-3" />
+        <MudSelect @bind-Value="project.PropertyId" Label="Property" Class="mb-3">
+            @foreach (var p in properties)
+            {
+                <MudSelectItem Value="@p.Id">@p.Address</MudSelectItem>
+            }
+        </MudSelect>
+        <MudTextField @bind-Value="project.VendorName" Label="Vendor Name" Class="mb-3" />
+        <MudNumericField @bind-Value="project.BidAmount" Label="Bid Amount" Format="C" Class="mb-3" />
+    </MudCardContent>
+    <MudCardActions>
+        <MudButton Variant="Variant.Filled" Color="Color.Primary" OnClick="Save">Create Project</MudButton>
+        <MudButton OnClick="@(() => Nav.NavigateTo("/maintenance"))">Cancel</MudButton>
+    </MudCardActions>
+</MudCard>
+
+@code {
+    private MaintenanceProjectDTO project = new();
+    private List<PropertyDTO> properties = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        properties = await Http.GetFromJsonAsync<List<PropertyDTO>>("api/properties") ?? new();
+    }
+
+    private async Task Save()
+    {
+        await Http.PostAsJsonAsync("api/maintenanceprojects", project);
+        Nav.NavigateTo("/maintenance");
+    }
+}

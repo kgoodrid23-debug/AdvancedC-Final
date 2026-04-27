@@ -1,0 +1,66 @@
+﻿@page "/invoicing"
+@using PropertyManagementApp.Shared.DTOs
+@inject HttpClient Http
+@inject NavigationManager Nav
+
+<PageTitle>Invoicing</PageTitle>
+<MudText Typo="Typo.h4" Class="mb-4">Invoices</MudText>
+
+<MudButton Variant="Variant.Filled" Color="Color.Primary" Class="mb-4"
+           OnClick="@(() => Nav.NavigateTo("/invoicing/create"))">
+    New Invoice
+</MudButton>
+
+@if (invoices == null)
+{
+    <MudProgressCircular Indeterminate="true" />
+}
+else
+{
+    <MudGrid Class="mb-4">
+        <MudItem xs="12" sm="6" md="3">
+            <MudCard>
+                <MudCardContent>
+                    <MudText Typo="Typo.subtitle2">Total Invoiced</MudText>
+                    <MudText Typo="Typo.h6">@invoices.Sum(i => i.TotalAmount).ToString("C")</MudText>
+                </MudCardContent>
+            </MudCard>
+        </MudItem>
+        <MudItem xs="12" sm="6" md="3">
+            <MudCard>
+                <MudCardContent>
+                    <MudText Typo="Typo.subtitle2">Overdue</MudText>
+                    <MudText Typo="Typo.h6" Style="color:red">@invoices.Count(i => i.Status == "Overdue")</MudText>
+                </MudCardContent>
+            </MudCard>
+        </MudItem>
+    </MudGrid>
+
+    <MudDataGrid T="InvoiceDTO" Items="invoices" Filterable="true">
+        <Columns>
+            <PropertyColumn Property="x => x.TenantName" Title="Tenant" />
+            <PropertyColumn Property="x => x.PropertyAddress" Title="Property" />
+            <PropertyColumn Property="x => x.InvoiceDate" Title="Invoice Date" />
+            <PropertyColumn Property="x => x.DueDate" Title="Due Date" />
+            <PropertyColumn Property="x => x.TotalAmount" Title="Amount" Format="C" />
+            <PropertyColumn Property="x => x.Status" Title="Status" />
+            <TemplateColumn Title="Actions">
+                <CellTemplate>
+                    <MudButton Size="Size.Small" Variant="Variant.Filled" Color="Color.Primary"
+                               OnClick="@(() => ViewInvoice(context.Item.Id))">View</MudButton>
+                </CellTemplate>
+            </TemplateColumn>
+        </Columns>
+    </MudDataGrid>
+}
+
+@code {
+    private List<InvoiceDTO>? invoices;
+
+    protected override async Task OnInitializedAsync()
+    {
+        invoices = await Http.GetFromJsonAsync<List<InvoiceDTO>>("api/invoice");
+    }
+
+    private void ViewInvoice(int id) => Nav.NavigateTo($"/invoicing/{id}");
+}

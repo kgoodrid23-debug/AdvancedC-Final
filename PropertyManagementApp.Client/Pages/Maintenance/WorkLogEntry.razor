@@ -1,0 +1,53 @@
+﻿@page "/maintenance/{Id:int}/worklog"
+@using PropertyManagementApp.Shared.DTOs
+@inject HttpClient Http
+@inject NavigationManager Nav
+@inject IJSRuntime JS
+
+<PageTitle>Work Log Entry</PageTitle>
+<MudText Typo="Typo.h4" Class="mb-4">Add Work Log</MudText>
+
+<MudCard Style="max-width: 600px;">
+    <MudCardContent>
+        <MudTextField @bind-Value="clockInStr" Label="Clock In" InputType="InputType.DateTimeLocal" Class="mb-3" />
+        <MudTextField @bind-Value="clockOutStr" Label="Clock Out" InputType="InputType.DateTimeLocal" Class="mb-3" />
+        <MudTextField @bind-Value="log.GpsLocation" Label="GPS Location" Class="mb-3" />
+        <MudButton Variant="Variant.Outlined" OnClick="CaptureGPS" Class="mb-3">Capture GPS</MudButton>
+        <MudTextField @bind-Value="log.Materials" Label="Materials Used" Lines="3" Class="mb-3" />
+        <MudTextField @bind-Value="log.Notes" Label="Notes" Lines="3" Class="mb-3" />
+    </MudCardContent>
+    <MudCardActions>
+        <MudButton Variant="Variant.Filled" Color="Color.Primary" OnClick="Save">Save Work Log</MudButton>
+        <MudButton OnClick="@(() => Nav.NavigateTo($"/maintenance/{Id}"))">Cancel</MudButton>
+    </MudCardActions>
+</MudCard>
+
+@code {
+    [Parameter] public int Id { get; set; }
+
+    private WorkLogDTO log = new();
+    private string clockInStr = DateTime.Now.ToString("yyyy-MM-ddTHH:mm");
+    private string clockOutStr = string.Empty;
+
+    private async Task CaptureGPS()
+    {
+        try
+        {
+            var coords = await JS.InvokeAsync<string>("getGeolocation");
+            log.GpsLocation = coords;
+        }
+        catch
+        {
+            log.GpsLocation = "GPS unavailable";
+        }
+    }
+
+    private async Task Save()
+    {
+        log.MaintenanceProjectId = Id;
+        log.ClockIn = DateTime.Parse(clockInStr);
+        log.ClockOut = string.IsNullOrEmpty(clockOutStr) ? null : DateTime.Parse(clockOutStr);
+        await Http.PostAsJsonAsync("api/worklog", log);
+        Nav.NavigateTo($"/maintenance/{Id}");
+    }
+}
