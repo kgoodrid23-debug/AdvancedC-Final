@@ -5,6 +5,7 @@ C:\Users\kgood\source\repos\PropertyManagementApp.Client\PropertyManagementApp.S
 C:\Users\kgood\source\repos\PropertyManagementApp.Client\PropertyManagementApp.Shared\obj\Debug\net9.0\PropertyManagementApp.Shared.AssemblyInfoInputs.cache
 C:\Users\kgood\source\repos\PropertyManagementApp.Client\PropertyManagementApp.Shared\obj\Debug\net9.0\PropertyManagementApp.Shared.AssemblyInfo.cs
 C:\Users\kgood\source\repos\PropertyManagementApp.Client\PropertyManagementApp.Shared\obj\Debug\net9.0\PropertyManagementApp.Shared.csproj.CoreCompileInputs.cache
+C:\Users\kgood\source\repos\PropertyManagementApp.Client\PropertyManagementApp.Shared\obj\Debug\net9.0\PropertyManagementApp.Shared.sourcelink.json
 C:\Users\kgood\source\repos\PropertyManagementApp.Client\PropertyManagementApp.Shared\obj\Debug\net9.0\PropertyManagementApp.Shared.dll
 C:\Users\kgood\source\repos\PropertyManagementApp.Client\PropertyManagementApp.Shared\obj\Debug\net9.0\refint\PropertyManagementApp.Shared.dll
 C:\Users\kgood\source\repos\PropertyManagementApp.Client\PropertyManagementApp.Shared\obj\Debug\net9.0\PropertyManagementApp.Shared.pdb
