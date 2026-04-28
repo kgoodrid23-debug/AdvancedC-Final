@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PropertyManagementApp.Client")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ac619caccc5f27fd56305fc8fe37b93d98e95edd")]
 [assembly: System.Reflection.AssemblyProductAttribute("PropertyManagementApp.Client")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PropertyManagementApp.Client")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

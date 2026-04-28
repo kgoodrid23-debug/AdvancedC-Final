@@ -1,7 +1,0 @@
-C:\Users\kgood\source\repos\PropertyManagementApp.Client\PropertyManagementApp.Client\obj\Debug\net9.0\PropertyManagementApp.Api.csproj.AssemblyReference.cache
-C:\Users\kgood\source\repos\PropertyManagementApp.Client\PropertyManagementApp.Client\obj\Debug\net9.0\rpswa.dswa.cache.json
-C:\Users\kgood\source\repos\PropertyManagementApp.Client\PropertyManagementApp.Client\obj\Debug\net9.0\PropertyManagementApp.Api.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\kgood\source\repos\PropertyManagementApp.Client\PropertyManagementApp.Client\obj\Debug\net9.0\PropertyManagementApp.Api.AssemblyInfoInputs.cache
-C:\Users\kgood\source\repos\PropertyManagementApp.Client\PropertyManagementApp.Client\obj\Debug\net9.0\PropertyManagementApp.Api.AssemblyInfo.cs
-C:\Users\kgood\source\repos\PropertyManagementApp.Client\PropertyManagementApp.Client\obj\Debug\net9.0\PropertyManagementApp.Api.csproj.CoreCompileInputs.cache
-C:\Users\kgood\source\repos\PropertyManagementApp.Client\PropertyManagementApp.Client\obj\Debug\net9.0\PropertyManagementApp.Api.MvcApplicationPartsAssemblyInfo.cache

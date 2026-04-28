@@ -1,4 +1,5 @@
 ﻿using Microsoft.EntityFrameworkCore;
+using PropertyManagementApp.Api.Models;
 
 namespace PropertyManagementApp.Api.Data
 {
@@ -23,8 +24,10 @@ namespace PropertyManagementApp.Api.Data
         public DbSet<EvictionStep> EvictionSteps { get; set; }
         public DbSet<EvictionNotice> EvictionNotices { get; set; }
         public DbSet<EvictionTemplate> EvictionTemplates { get; set; }
-    
-    protected override void OnModelCreating(ModelBuilder modelBuilder)
+        public DbSet<User> Users { get; set; }
+
+
+        protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             modelBuilder.Entity<EvictionCase>()
                 .HasOne(e => e.Tenant)

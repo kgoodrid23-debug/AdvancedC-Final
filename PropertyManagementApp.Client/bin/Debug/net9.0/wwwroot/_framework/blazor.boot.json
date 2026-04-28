@@ -1,8 +1,9 @@
 {
   "mainAssemblyName": "PropertyManagementApp.Client",
   "resources": {
-    "hash": "sha256-x2Q7EVaMWi/+npIgXq5VeCtp/DJyhVDq4Ve+nJzKjhU=",
+    "hash": "sha256-+naUFqcXUxq0E9qB0NkdD0v/WroDGyOQ/iJ8RMFsalY=",
     "fingerprinting": {
+      "BCrypt.Net-Next.dwn6rgs717.wasm": "BCrypt.Net-Next.wasm",
       "Microsoft.AspNetCore.Authorization.ag393jzyei.wasm": "Microsoft.AspNetCore.Authorization.wasm",
       "Microsoft.AspNetCore.Components.6n06tqyzkk.wasm": "Microsoft.AspNetCore.Components.wasm",
       "Microsoft.AspNetCore.Components.Forms.m1vdzjxszk.wasm": "Microsoft.AspNetCore.Components.Forms.wasm",
@@ -204,10 +205,10 @@
       "icudt_CJK.tjcz0u77k5.dat": "icudt_CJK.dat",
       "icudt_EFIGS.tptq2av103.dat": "icudt_EFIGS.dat",
       "icudt_no_CJK.lfu7j35m59.dat": "icudt_no_CJK.dat",
-      "PropertyManagementApp.Shared.i6w4c98ro3.wasm": "PropertyManagementApp.Shared.wasm",
-      "PropertyManagementApp.Shared.8hkw2r2si0.pdb": "PropertyManagementApp.Shared.pdb",
-      "PropertyManagementApp.Client.738mo2e5to.wasm": "PropertyManagementApp.Client.wasm",
-      "PropertyManagementApp.Client.6bgs0t3l1n.pdb": "PropertyManagementApp.Client.pdb"
+      "PropertyManagementApp.Shared.8kzx4fy3s3.wasm": "PropertyManagementApp.Shared.wasm",
+      "PropertyManagementApp.Shared.up6hnfmmjd.pdb": "PropertyManagementApp.Shared.pdb",
+      "PropertyManagementApp.Client.v8pyaw70o2.wasm": "PropertyManagementApp.Client.wasm",
+      "PropertyManagementApp.Client.bul8i3s8y8.pdb": "PropertyManagementApp.Client.pdb"
     },
     "jsModuleNative": {
       "dotnet.native.l1ds2rhypd.js": "sha256-CU8oL4L0VAwGe3hCyxZDy7keJq9dcsWED0JKqrvlUb4="
@@ -228,6 +229,7 @@
       "System.Private.CoreLib.oeylrje5r0.wasm": "sha256-kBctNlE4dRKf2skTHn0v97OexfJRw4dlYh5Coquf9h4="
     },
     "assembly": {
+      "BCrypt.Net-Next.dwn6rgs717.wasm": "sha256-fXlJA0rHKvVqyONTqHyf8DpHzhQgVDdlcPCWLNECUik=",
       "Microsoft.AspNetCore.Authorization.ag393jzyei.wasm": "sha256-RscIurbQpnWRhTIvRKM9KFZ5sqbt60j6kiO4dn3PtpA=",
       "Microsoft.AspNetCore.Components.6n06tqyzkk.wasm": "sha256-PvLIDYniM2DY3W8GknTNAhEdaTd4Z2pchuOhr0TtzzQ=",
       "Microsoft.AspNetCore.Components.Forms.m1vdzjxszk.wasm": "sha256-luLXsHftpUDQoZvS5jq+/ge6hUEjyCCa2+2Bs1TQvIQ=",
@@ -420,12 +422,12 @@
       "WindowsBase.p8fley4coh.wasm": "sha256-aRYzLqbGeHVYVMueB/ppfGVKTJ8jPRnWCHEGfFXiSG4=",
       "mscorlib.gr56bjb982.wasm": "sha256-rGm+fePHcRdNKLvNvl2ALv504HZc6ufZZqaXcOLo8HQ=",
       "netstandard.3vbiim3d7s.wasm": "sha256-j+YhS0xT+ZUStadRqdIFX5q3MfD09IJhCcEkJ3y3Kh0=",
-      "PropertyManagementApp.Shared.i6w4c98ro3.wasm": "sha256-FvQbAhLDvIC/B925Xg7cCVJdchEammUFOCU2vtCpLhQ=",
-      "PropertyManagementApp.Client.738mo2e5to.wasm": "sha256-ja0c1ws0wCuuHtGV15JsNzYgTkOHkSNAXVQ9AgcP7Q4="
+      "PropertyManagementApp.Shared.8kzx4fy3s3.wasm": "sha256-uM2uSl9DqJGfylRSQKzguppfs8sozyqrryJc0d+L+2M=",
+      "PropertyManagementApp.Client.v8pyaw70o2.wasm": "sha256-sREZ36uHspH8FiJMOb4UDxdgiX7xQhRz9iq+dqyiPvA="
     },
     "pdb": {
-      "PropertyManagementApp.Shared.8hkw2r2si0.pdb": "sha256-VCJXdRpL9MzWNkuwymOXj9JpbrJFy+HwF0Np9ZR9ozI=",
-      "PropertyManagementApp.Client.6bgs0t3l1n.pdb": "sha256-brpB+XgmldrYziMBaB9m8l8VcwF+GK0G1QbDHtdHAIA="
+      "PropertyManagementApp.Shared.up6hnfmmjd.pdb": "sha256-vtA6d1sVKlvPuNNhQ/4XcKCy7ZsdprZlHJ9iwD+JFS0=",
+      "PropertyManagementApp.Client.bul8i3s8y8.pdb": "sha256-beFSMhdL4WnFS4NBwRaDIzwHmRur8UadXBnfuOHjygI="
     }
   },
   "cacheBootResources": true,
