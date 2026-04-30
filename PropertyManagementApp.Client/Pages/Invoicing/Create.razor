@@ -1,6 +1,6 @@
 ﻿@page "/invoicing/create"
 @using PropertyManagementApp.Shared.DTOs
-@inject HttpClient Http
+@inject IHttpClientFactory HttpClientFactory
 @inject NavigationManager Nav
 
 <PageTitle>Create Invoice</PageTitle>
@@ -14,12 +14,14 @@
                 <MudSelectItem Value="@t.Id">@t.FirstName @t.LastName</MudSelectItem>
             }
         </MudSelect>
+
         <MudSelect @bind-Value="invoice.PropertyId" Label="Property" Class="mb-3">
             @foreach (var p in properties)
             {
                 <MudSelectItem Value="@p.Id">@p.Address</MudSelectItem>
             }
         </MudSelect>
+
         <MudDatePicker @bind-Date="invoiceDate" Label="Invoice Date" Class="mb-3" />
         <MudDatePicker @bind-Date="dueDate" Label="Due Date" Class="mb-3" />
         <MudNumericField @bind-Value="invoice.TaxRate" Label="Tax Rate %" Class="mb-3" />
@@ -27,6 +29,7 @@
         <MudTextField @bind-Value="invoice.Notes" Label="Notes" Lines="3" Class="mb-3" />
 
         <MudText Typo="Typo.h6" Class="mb-2">Line Items</MudText>
+
         @foreach (var item in invoice.LineItems)
         {
             <MudGrid Class="mb-2">
@@ -46,18 +49,29 @@
                     <MudNumericField @bind-Value="item.UnitPrice" Label="Unit Price" />
                 </MudItem>
                 <MudItem xs="1">
-                    <MudIconButton Icon="@Icons.Material.Filled.Delete" Color="Color.Error"
+                    <MudIconButton Icon="@Icons.Material.Filled.Delete"
+                                   Color="Color.Error"
                                    OnClick="@(() => invoice.LineItems.Remove(item))" />
                 </MudItem>
             </MudGrid>
         }
-        <MudButton Variant="Variant.Outlined" OnClick="AddLineItem" Class="mb-3">Add Line Item</MudButton>
 
-        <MudText Typo="Typo.h6">Total: @CalculateTotal().ToString("C")</MudText>
+        <MudButton Variant="Variant.Outlined" OnClick="AddLineItem" Class="mb-3">
+            Add Line Item
+        </MudButton>
+
+        <MudText Typo="Typo.h6">
+            Total: @CalculateTotal().ToString("C")
+        </MudText>
     </MudCardContent>
+
     <MudCardActions>
-        <MudButton Variant="Variant.Filled" Color="Color.Primary" OnClick="Save">Create Invoice</MudButton>
-        <MudButton OnClick="@(() => Nav.NavigateTo("/invoicing"))">Cancel</MudButton>
+        <MudButton Variant="Variant.Filled" Color="Color.Primary" OnClick="Save">
+            Create Invoice
+        </MudButton>
+        <MudButton OnClick="@(() => Nav.NavigateTo("/invoicing"))">
+            Cancel
+        </MudButton>
     </MudCardActions>
 </MudCard>
 
@@ -65,8 +79,11 @@
     private InvoiceDTO invoice = new() { LineItems = new() };
     private List<TenantDTO> tenants = new();
     private List<PropertyDTO> properties = new();
+
     private DateTime? invoiceDate = DateTime.Today;
     private DateTime? dueDate = DateTime.Today.AddDays(30);
+
+    private HttpClient Http => HttpClientFactory.CreateClient("ApiClient");
 
     protected override async Task OnInitializedAsync()
     {
@@ -76,7 +93,11 @@
 
     private void AddLineItem()
     {
-        invoice.LineItems.Add(new InvoiceLineItemDTO { Type = "Labor", Quantity = 1 });
+        invoice.LineItems.Add(new InvoiceLineItemDTO
+        {
+            Type = "Labor",
+            Quantity = 1
+        });
     }
 
     private decimal CalculateTotal()
@@ -91,7 +112,9 @@
         invoice.InvoiceDate = invoiceDate ?? DateTime.Today;
         invoice.DueDate = dueDate ?? DateTime.Today.AddDays(30);
         invoice.TotalAmount = CalculateTotal();
+
         await Http.PostAsJsonAsync("api/invoice", invoice);
+
         Nav.NavigateTo("/invoicing");
     }
 }

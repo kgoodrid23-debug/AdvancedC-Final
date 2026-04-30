@@ -1,0 +1,53 @@
+﻿@page "/test-auth"
+@inject IHttpClientFactory HttpClientFactory
+
+<MudContainer Class="pa-6">
+
+    <MudText Typo="Typo.h5">Auth Test Page</MudText>
+
+    <MudButton OnClick="CallSecureEndpoint" Color="Color.Primary" Class="mt-3">
+        Call Secure Endpoint
+    </MudButton>
+
+    <MudButton OnClick="CallPublicEndpoint" Color="Color.Secondary" Class="mt-3 ml-2">
+        Call Public Endpoint
+    </MudButton>
+
+    @if (!string.IsNullOrEmpty(result))
+    {
+        <MudAlert Class="mt-3" Severity="Severity.Info">
+            @result
+        </MudAlert>
+    }
+
+</MudContainer>
+
+@code {
+    private string? result;
+
+    private async Task CallSecureEndpoint()
+    {
+        try
+        {
+            var Http = HttpClientFactory.CreateClient("ApiClient");
+            result = await Http.GetStringAsync("api/auth/secure-test");
+        }
+        catch (Exception ex)
+        {
+            result = $"Secure error: {ex.Message}";
+        }
+    }
+
+    private async Task CallPublicEndpoint()
+    {
+        try
+        {
+            var Http = HttpClientFactory.CreateClient("ApiClient");
+            result = await Http.GetStringAsync("api/auth/public-test");
+        }
+        catch (Exception ex)
+        {
+            result = $"Public error: {ex.Message}";
+        }
+    }
+}

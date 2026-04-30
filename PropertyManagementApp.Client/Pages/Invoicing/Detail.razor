@@ -1,6 +1,6 @@
 ﻿@page "/invoicing/{Id:int}"
 @using PropertyManagementApp.Shared.DTOs
-@inject HttpClient Http
+@inject IHttpClientFactory HttpClientFactory
 @inject NavigationManager Nav
 @inject IJSRuntime JS
 
@@ -13,13 +13,24 @@
 else
 {
     <MudButton Variant="Variant.Outlined" Class="mb-4 no-print"
-               OnClick="@(() => Nav.NavigateTo("/invoicing"))">Back</MudButton>
+               OnClick="@(() => Nav.NavigateTo("/invoicing"))">
+        Back
+    </MudButton>
+
     <MudButton Variant="Variant.Filled" Color="Color.Primary" Class="mb-4 no-print"
-               OnClick="Print">Print</MudButton>
+               OnClick="Print">
+        Print
+    </MudButton>
+
     <MudButton Variant="Variant.Filled" Color="Color.Success" Class="mb-4 no-print"
-               OnClick="SendInvoice">Send Invoice</MudButton>
+               OnClick="SendInvoice">
+        Send Invoice
+    </MudButton>
+
     <MudButton Variant="Variant.Filled" Color="Color.Warning" Class="mb-4 no-print"
-               OnClick="MarkPaid">Mark Paid</MudButton>
+               OnClick="MarkPaid">
+        Mark Paid
+    </MudButton>
 
     <MudText Typo="Typo.h5">Invoice #@invoice.Id</MudText>
     <MudText>Tenant: @invoice.TenantName</MudText>
@@ -57,6 +68,8 @@ else
 
     private InvoiceDTO? invoice;
 
+    private HttpClient Http => HttpClientFactory.CreateClient("ApiClient");
+
     protected override async Task OnInitializedAsync()
     {
         invoice = await Http.GetFromJsonAsync<InvoiceDTO>($"api/invoice/{Id}");
@@ -71,7 +84,9 @@ else
     private async Task MarkPaid()
     {
         invoice!.Status = "Paid";
+
         await Http.PutAsJsonAsync($"api/invoice/{Id}", invoice);
+
         await OnInitializedAsync();
     }
 

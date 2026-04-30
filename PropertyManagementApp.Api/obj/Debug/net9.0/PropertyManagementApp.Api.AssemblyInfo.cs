@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PropertyManagementApp.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ac619caccc5f27fd56305fc8fe37b93d98e95edd")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0bb1f0a36d5495dc5bcce19c676993563cb3205f")]
 [assembly: System.Reflection.AssemblyProductAttribute("PropertyManagementApp.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PropertyManagementApp.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

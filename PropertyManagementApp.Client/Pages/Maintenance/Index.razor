@@ -1,12 +1,17 @@
 ﻿@page "/maintenance"
+@using Microsoft.AspNetCore.Authorization
 @using PropertyManagementApp.Shared.DTOs
-@inject HttpClient Http
+@inject IHttpClientFactory HttpClientFactory
 @inject NavigationManager Nav
+@attribute [Authorize(Roles = "landlord,admin")]
 
 <PageTitle>Maintenance</PageTitle>
+
 <MudText Typo="Typo.h4" Class="mb-4">Maintenance Projects</MudText>
 
-<MudButton Variant="Variant.Filled" Color="Color.Primary" Class="mb-4"
+<MudButton Variant="Variant.Filled"
+           Color="Color.Primary"
+           Class="mb-4"
            OnClick="@(() => Nav.NavigateTo("/maintenance/create"))">
     New Project
 </MudButton>
@@ -22,15 +27,20 @@ else
         {
             <MudItem xs="12" md="2">
                 <MudText Typo="Typo.h6" Class="mb-2">@status</MudText>
+
                 @foreach (var project in projects.Where(p => p.Status == status))
                 {
-                    <MudCard Class="mb-2" Style="cursor:pointer" @onclick="@(() => Nav.NavigateTo($"/maintenance/{project.Id}"))">
+                    <MudCard Class="mb-2"
+                             Style="cursor:pointer"
+                             @onclick="@(() => Nav.NavigateTo($"/maintenance/{project.Id}"))">
+
                         <MudCardContent>
                             <MudText Typo="Typo.subtitle2">@project.Title</MudText>
                             <MudText Typo="Typo.body2">@project.PropertyAddress</MudText>
                             <MudText Typo="Typo.body2">@project.VendorName</MudText>
                             <MudText Typo="Typo.body2">@project.BidAmount.ToString("C")</MudText>
                         </MudCardContent>
+
                     </MudCard>
                 }
             </MudItem>
@@ -40,10 +50,17 @@ else
 
 @code {
     private List<MaintenanceProjectDTO>? projects;
-    private List<string> statuses = new() { "Bid", "Approved", "Work Order", "Invoiced", "Closed" };
+
+    private List<string> statuses = new()
+    {
+        "Bid", "Approved", "Work Order", "Invoiced", "Closed"
+    };
 
     protected override async Task OnInitializedAsync()
     {
-        projects = await Http.GetFromJsonAsync<List<MaintenanceProjectDTO>>("api/maintenanceprojects");
+        var Http = HttpClientFactory.CreateClient("ApiClient");
+
+        projects = await Http.GetFromJsonAsync<List<MaintenanceProjectDTO>>(
+            "api/maintenanceprojects");
     }
 }

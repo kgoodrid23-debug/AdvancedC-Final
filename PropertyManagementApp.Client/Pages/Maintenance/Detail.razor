@@ -1,6 +1,6 @@
 ﻿@page "/maintenance/{Id:int}"
 @using PropertyManagementApp.Shared.DTOs
-@inject HttpClient Http
+@inject IHttpClientFactory HttpClientFactory
 @inject NavigationManager Nav
 
 <PageTitle>Maintenance Detail</PageTitle>
@@ -12,20 +12,30 @@
 else
 {
     <MudText Typo="Typo.h4" Class="mb-4">@project.Title</MudText>
-    <MudText Class="mb-4">@project.PropertyAddress — @project.VendorName — @project.BidAmount.ToString("C")</MudText>
 
-    <MudText Typo="Typo.subtitle1" Class="mb-2">Status: @project.Status</MudText>
+    <MudText Class="mb-4">
+        @project.PropertyAddress — @project.VendorName — @project.BidAmount.ToString("C")
+    </MudText>
+
+    <MudText Typo="Typo.subtitle1" Class="mb-2">
+        Status: @project.Status
+    </MudText>
 
     <MudButtonGroup Variant="Variant.Outlined" Class="mb-4">
         @foreach (var status in statuses)
         {
             <MudButton Color="@(project.Status == status ? Color.Primary : Color.Default)"
-                       OnClick="@(() => UpdateStatus(status))">@status</MudButton>
+                       OnClick="@(() => UpdateStatus(status))">
+                @status
+            </MudButton>
         }
     </MudButtonGroup>
 
     <MudText Typo="Typo.h6" Class="mb-2">Work Logs</MudText>
-    <MudButton Variant="Variant.Filled" Color="Color.Primary" Class="mb-3"
+
+    <MudButton Variant="Variant.Filled"
+               Color="Color.Primary"
+               Class="mb-3"
                OnClick="@(() => Nav.NavigateTo($"/maintenance/{Id}/worklog"))">
         Add Work Log
     </MudButton>
@@ -40,6 +50,7 @@ else
                 <MudTh>Materials</MudTh>
                 <MudTh>Notes</MudTh>
             </HeaderContent>
+
             <RowTemplate>
                 <MudTd>@context.ClockIn.ToShortDateString()</MudTd>
                 <MudTd>@context.ClockOut?.ToShortDateString()</MudTd>
@@ -60,18 +71,30 @@ else
 
     private MaintenanceProjectDTO? project;
     private List<WorkLogDTO> workLogs = new();
-    private List<string> statuses = new() { "Bid", "Approved", "Work Order", "Invoiced", "Closed" };
 
-    protected override async Task OnInitializedAsync()
+    private List<string> statuses = new()
     {
-        project = await Http.GetFromJsonAsync<MaintenanceProjectDTO>($"api/maintenanceprojects/{Id}");
-        workLogs = await Http.GetFromJsonAsync<List<WorkLogDTO>>($"api/worklogs?projectId={Id}") ?? new();
+        "Bid", "Approved", "Work Order", "Invoiced", "Closed"
+    };
+
+    private HttpClient Http => HttpClientFactory.CreateClient("ApiClient");
+
+    protected override async Task OnParametersSetAsync()
+    {
+        project = await Http.GetFromJsonAsync<MaintenanceProjectDTO>(
+            $"api/maintenanceprojects/{Id}");
+
+        workLogs = await Http.GetFromJsonAsync<List<WorkLogDTO>>(
+            $"api/worklogs?projectId={Id}") ?? new();
     }
 
     private async Task UpdateStatus(string status)
     {
         project!.Status = status;
-        await Http.PutAsJsonAsync($"api/maintenanceprojects/{Id}", project);
-        await OnInitializedAsync();
+
+        await Http.PutAsJsonAsync(
+            $"api/maintenanceprojects/{Id}", project);
+
+        await OnParametersSetAsync();
     }
 }

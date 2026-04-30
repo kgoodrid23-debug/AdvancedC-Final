@@ -1,7 +1,10 @@
 ﻿@page "/rent-records"
+@using Microsoft.AspNetCore.Authorization
 @using PropertyManagementApp.Shared.DTOs
-@inject HttpClient Http
+@inject IHttpClientFactory HttpClientFactory
 @inject NavigationManager Nav
+@attribute [Authorize(Roles = "landlord,admin")]
+@inject TokenStore TokenStore
 
 <PageTitle>Rent Records</PageTitle>
 <MudText Typo="Typo.h4" Class="mb-4">Rent Records</MudText>
@@ -36,6 +39,12 @@ else
 
     protected override async Task OnInitializedAsync()
     {
+        var token = await TokenStore.GetToken();
+        Console.WriteLine($"TOKEN: {token}");
+
+        var Http = HttpClientFactory.CreateClient("ApiClient");
+
+
         tenants = await Http.GetFromJsonAsync<List<TenantDTO>>("api/tenants");
     }
 
@@ -43,4 +52,5 @@ else
     {
         Nav.NavigateTo($"/rent-records/tenant/{id}");
     }
+
 }

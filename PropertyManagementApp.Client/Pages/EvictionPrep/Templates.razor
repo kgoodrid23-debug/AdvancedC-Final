@@ -1,6 +1,6 @@
 ﻿@page "/eviction-prep/templates"
 @using PropertyManagementApp.Shared.DTOs
-@inject HttpClient Http
+@inject IHttpClientFactory HttpClientFactory
 
 <PageTitle>Notice Templates</PageTitle>
 <MudText Typo="Typo.h4" Class="mb-4">Notice Templates</MudText>
@@ -52,6 +52,8 @@ else
     private List<EvictionTemplateDTO>? templates;
     private EvictionTemplateDTO? editingTemplate;
     private bool showForm = false;
+
+    private HttpClient Http => HttpClientFactory.CreateClient("ApiClient");
 
     protected override async Task OnInitializedAsync()
     {

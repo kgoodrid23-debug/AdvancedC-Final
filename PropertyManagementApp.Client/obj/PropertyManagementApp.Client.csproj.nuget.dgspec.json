@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj": {}
+    "C:\\Users\\kgood\\PropertyManagementApp.Client.Copy\\PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj": {}
   },
   "projects": {
-    "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj": {
+    "C:\\Users\\kgood\\PropertyManagementApp.Client.Copy\\PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj",
+        "projectUniqueName": "C:\\Users\\kgood\\PropertyManagementApp.Client.Copy\\PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj",
         "projectName": "PropertyManagementApp.Client",
-        "projectPath": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj",
+        "projectPath": "C:\\Users\\kgood\\PropertyManagementApp.Client.Copy\\PropertyManagementApp.Client\\PropertyManagementApp.Client.csproj",
         "packagesPath": "C:\\Users\\kgood\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Client\\obj\\",
+        "outputPath": "C:\\Users\\kgood\\PropertyManagementApp.Client.Copy\\PropertyManagementApp.Client\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -33,8 +33,8 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj": {
-                "projectPath": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj"
+              "C:\\Users\\kgood\\PropertyManagementApp.Client.Copy\\PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj": {
+                "projectPath": "C:\\Users\\kgood\\PropertyManagementApp.Client.Copy\\PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj"
               }
             }
           }
@@ -59,14 +59,26 @@
               "target": "Package",
               "version": "[4.1.0, )"
             },
+            "Microsoft.AspNetCore.Components.Authorization": {
+              "target": "Package",
+              "version": "[9.0.15, )"
+            },
             "Microsoft.AspNetCore.Components.WebAssembly": {
               "target": "Package",
-              "version": "[9.0.14, )"
+              "version": "[9.0.15, )"
+            },
+            "Microsoft.AspNetCore.Components.WebAssembly.Authentication": {
+              "target": "Package",
+              "version": "[9.0.15, )"
             },
             "Microsoft.AspNetCore.Components.WebAssembly.DevServer": {
               "suppressParent": "All",
               "target": "Package",
-              "version": "[9.0.14, )"
+              "version": "[9.0.15, )"
+            },
+            "Microsoft.Extensions.Http": {
+              "target": "Package",
+              "version": "[9.0.15, )"
             },
             "Microsoft.NET.ILLink.Tasks": {
               "suppressParent": "All",
@@ -83,6 +95,10 @@
             "MudBlazor": {
               "target": "Package",
               "version": "[9.3.0, )"
+            },
+            "System.IdentityModel.Tokens.Jwt": {
+              "target": "Package",
+              "version": "[8.17.0, )"
             }
           },
           "imports": [
@@ -116,14 +132,14 @@
         }
       }
     },
-    "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj": {
+    "C:\\Users\\kgood\\PropertyManagementApp.Client.Copy\\PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj",
+        "projectUniqueName": "C:\\Users\\kgood\\PropertyManagementApp.Client.Copy\\PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj",
         "projectName": "PropertyManagementApp.Shared",
-        "projectPath": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj",
+        "projectPath": "C:\\Users\\kgood\\PropertyManagementApp.Client.Copy\\PropertyManagementApp.Shared\\PropertyManagementApp.Shared.csproj",
         "packagesPath": "C:\\Users\\kgood\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\kgood\\source\\repos\\PropertyManagementApp.Client\\PropertyManagementApp.Shared\\obj\\",
+        "outputPath": "C:\\Users\\kgood\\PropertyManagementApp.Client.Copy\\PropertyManagementApp.Shared\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

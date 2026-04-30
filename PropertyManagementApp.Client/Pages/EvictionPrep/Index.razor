@@ -1,7 +1,11 @@
 ﻿@page "/eviction-prep"
+@using Microsoft.AspNetCore.Authorization
 @using PropertyManagementApp.Shared.DTOs
-@inject HttpClient Http
+@inject IHttpClientFactory HttpClientFactory
 @inject NavigationManager Nav
+@attribute [Authorize(Roles = "landlord,admin")]
+
+
 
 <PageTitle>Eviction Prep</PageTitle>
 
@@ -72,6 +76,8 @@ else
     private List<PropertyDTO> properties = new();
     private bool newCaseVisible = false;
     private EvictionCaseDTO newCase = new();
+
+    private HttpClient Http => HttpClientFactory.CreateClient("ApiClient");
 
     protected override async Task OnInitializedAsync()
     {

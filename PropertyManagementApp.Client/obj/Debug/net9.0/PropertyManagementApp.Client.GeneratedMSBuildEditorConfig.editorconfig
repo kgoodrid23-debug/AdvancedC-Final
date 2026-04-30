@@ -16,105 +16,121 @@ build_property.EnforceExtendedAnalyzerRules =
 build_property._SupportedPlatformList = browser
 build_property.RootNamespace = PropertyManagementApp.Client
 build_property.RootNamespace = PropertyManagementApp.Client
-build_property.ProjectDir = C:\Users\kgood\source\repos\PropertyManagementApp.Client\PropertyManagementApp.Client\
+build_property.ProjectDir = C:\Users\kgood\PropertyManagementApp.Client.Copy\PropertyManagementApp.Client\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = false
 build_property.RazorLangVersion = 9.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = C:\Users\kgood\source\repos\PropertyManagementApp.Client\PropertyManagementApp.Client
+build_property.MSBuildProjectDirectory = C:\Users\kgood\PropertyManagementApp.Client.Copy\PropertyManagementApp.Client
 build_property._RazorSourceGeneratorDebug = 
 build_property.EffectiveAnalysisLevelStyle = 9.0
 build_property.EnableCodeStyleSeverity = 
 
-[C:/Users/kgood/source/repos/PropertyManagementApp.Client/PropertyManagementApp.Client/App.razor]
+[C:/Users/kgood/PropertyManagementApp.Client.Copy/PropertyManagementApp.Client/App.razor]
 build_metadata.AdditionalFiles.TargetPath = QXBwLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/kgood/source/repos/PropertyManagementApp.Client/PropertyManagementApp.Client/Pages/EvictionPrep/CaseDetail.razor]
+[C:/Users/kgood/PropertyManagementApp.Client.Copy/PropertyManagementApp.Client/Layout/LoginLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = TGF5b3V0XExvZ2luTGF5b3V0LnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kgood/PropertyManagementApp.Client.Copy/PropertyManagementApp.Client/Pages/EvictionPrep/CaseDetail.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXZpY3Rpb25QcmVwXENhc2VEZXRhaWwucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/kgood/source/repos/PropertyManagementApp.Client/PropertyManagementApp.Client/Pages/EvictionPrep/Index.razor]
+[C:/Users/kgood/PropertyManagementApp.Client.Copy/PropertyManagementApp.Client/Pages/EvictionPrep/Index.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXZpY3Rpb25QcmVwXEluZGV4LnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/kgood/source/repos/PropertyManagementApp.Client/PropertyManagementApp.Client/Pages/EvictionPrep/NoticeEditor.razor]
+[C:/Users/kgood/PropertyManagementApp.Client.Copy/PropertyManagementApp.Client/Pages/EvictionPrep/NoticeEditor.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXZpY3Rpb25QcmVwXE5vdGljZUVkaXRvci5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/kgood/source/repos/PropertyManagementApp.Client/PropertyManagementApp.Client/Pages/EvictionPrep/Templates.razor]
+[C:/Users/kgood/PropertyManagementApp.Client.Copy/PropertyManagementApp.Client/Pages/EvictionPrep/Templates.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXZpY3Rpb25QcmVwXFRlbXBsYXRlcy5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/kgood/source/repos/PropertyManagementApp.Client/PropertyManagementApp.Client/Pages/Invoicing/Create.razor]
+[C:/Users/kgood/PropertyManagementApp.Client.Copy/PropertyManagementApp.Client/Pages/Invoicing/Create.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW52b2ljaW5nXENyZWF0ZS5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/kgood/source/repos/PropertyManagementApp.Client/PropertyManagementApp.Client/Pages/Invoicing/Detail.razor]
+[C:/Users/kgood/PropertyManagementApp.Client.Copy/PropertyManagementApp.Client/Pages/Invoicing/Detail.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW52b2ljaW5nXERldGFpbC5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/kgood/source/repos/PropertyManagementApp.Client/PropertyManagementApp.Client/Pages/Invoicing/Edit.razor]
+[C:/Users/kgood/PropertyManagementApp.Client.Copy/PropertyManagementApp.Client/Pages/Invoicing/Edit.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW52b2ljaW5nXEVkaXQucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/kgood/source/repos/PropertyManagementApp.Client/PropertyManagementApp.Client/Pages/Invoicing/Index.razor]
+[C:/Users/kgood/PropertyManagementApp.Client.Copy/PropertyManagementApp.Client/Pages/Invoicing/Index.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW52b2ljaW5nXEluZGV4LnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/kgood/source/repos/PropertyManagementApp.Client/PropertyManagementApp.Client/Pages/Maintenance/Create.razor]
+[C:/Users/kgood/PropertyManagementApp.Client.Copy/PropertyManagementApp.Client/Pages/LoginStuff/Login.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTG9naW5TdHVmZlxMb2dpbi5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kgood/PropertyManagementApp.Client.Copy/PropertyManagementApp.Client/Pages/LoginStuff/RedirectToLogin.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTG9naW5TdHVmZlxSZWRpcmVjdFRvTG9naW4ucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kgood/PropertyManagementApp.Client.Copy/PropertyManagementApp.Client/Pages/LoginStuff/TestAuth.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTG9naW5TdHVmZlxUZXN0QXV0aC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/kgood/PropertyManagementApp.Client.Copy/PropertyManagementApp.Client/Pages/Maintenance/Create.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTWFpbnRlbmFuY2VcQ3JlYXRlLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/kgood/source/repos/PropertyManagementApp.Client/PropertyManagementApp.Client/Pages/Maintenance/Detail.razor]
+[C:/Users/kgood/PropertyManagementApp.Client.Copy/PropertyManagementApp.Client/Pages/Maintenance/Detail.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTWFpbnRlbmFuY2VcRGV0YWlsLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/kgood/source/repos/PropertyManagementApp.Client/PropertyManagementApp.Client/Pages/Maintenance/Index.razor]
+[C:/Users/kgood/PropertyManagementApp.Client.Copy/PropertyManagementApp.Client/Pages/Maintenance/Index.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTWFpbnRlbmFuY2VcSW5kZXgucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/kgood/source/repos/PropertyManagementApp.Client/PropertyManagementApp.Client/Pages/Maintenance/WorkLogEntry.razor]
+[C:/Users/kgood/PropertyManagementApp.Client.Copy/PropertyManagementApp.Client/Pages/Maintenance/WorkLogEntry.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTWFpbnRlbmFuY2VcV29ya0xvZ0VudHJ5LnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/kgood/source/repos/PropertyManagementApp.Client/PropertyManagementApp.Client/Pages/RentCollection/Detail.razor]
+[C:/Users/kgood/PropertyManagementApp.Client.Copy/PropertyManagementApp.Client/Pages/RentCollection/Detail.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUmVudENvbGxlY3Rpb25cRGV0YWlsLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/kgood/source/repos/PropertyManagementApp.Client/PropertyManagementApp.Client/Pages/RentCollection/Index.razor]
+[C:/Users/kgood/PropertyManagementApp.Client.Copy/PropertyManagementApp.Client/Pages/RentCollection/Index.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUmVudENvbGxlY3Rpb25cSW5kZXgucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/kgood/source/repos/PropertyManagementApp.Client/PropertyManagementApp.Client/Pages/RentCollection/LateFeeConfig.razor]
+[C:/Users/kgood/PropertyManagementApp.Client.Copy/PropertyManagementApp.Client/Pages/RentCollection/LateFeeConfig.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUmVudENvbGxlY3Rpb25cTGF0ZUZlZUNvbmZpZy5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/kgood/source/repos/PropertyManagementApp.Client/PropertyManagementApp.Client/Pages/RentRecords/Index.razor]
+[C:/Users/kgood/PropertyManagementApp.Client.Copy/PropertyManagementApp.Client/Pages/RentRecords/Index.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUmVudFJlY29yZHNcSW5kZXgucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/kgood/source/repos/PropertyManagementApp.Client/PropertyManagementApp.Client/Pages/RentRecords/MonthlyStatement.razor]
+[C:/Users/kgood/PropertyManagementApp.Client.Copy/PropertyManagementApp.Client/Pages/RentRecords/MonthlyStatement.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUmVudFJlY29yZHNcTW9udGhseVN0YXRlbWVudC5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/kgood/source/repos/PropertyManagementApp.Client/PropertyManagementApp.Client/Pages/RentRecords/PropertyLedger.razor]
+[C:/Users/kgood/PropertyManagementApp.Client.Copy/PropertyManagementApp.Client/Pages/RentRecords/PropertyLedger.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUmVudFJlY29yZHNcUHJvcGVydHlMZWRnZXIucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/kgood/source/repos/PropertyManagementApp.Client/PropertyManagementApp.Client/Pages/RentRecords/TenantLedger.razor]
+[C:/Users/kgood/PropertyManagementApp.Client.Copy/PropertyManagementApp.Client/Pages/RentRecords/TenantLedger.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUmVudFJlY29yZHNcVGVuYW50TGVkZ2VyLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/kgood/source/repos/PropertyManagementApp.Client/PropertyManagementApp.Client/_Imports.razor]
+[C:/Users/kgood/PropertyManagementApp.Client.Copy/PropertyManagementApp.Client/_Imports.razor]
 build_metadata.AdditionalFiles.TargetPath = X0ltcG9ydHMucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/kgood/source/repos/PropertyManagementApp.Client/PropertyManagementApp.Client/Layout/MainLayout.razor]
+[C:/Users/kgood/PropertyManagementApp.Client.Copy/PropertyManagementApp.Client/Layout/MainLayout.razor]
 build_metadata.AdditionalFiles.TargetPath = TGF5b3V0XE1haW5MYXlvdXQucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = b-hhelqk0e90
 
-[C:/Users/kgood/source/repos/PropertyManagementApp.Client/PropertyManagementApp.Client/Layout/NavMenu.razor]
+[C:/Users/kgood/PropertyManagementApp.Client.Copy/PropertyManagementApp.Client/Layout/NavMenu.razor]
 build_metadata.AdditionalFiles.TargetPath = TGF5b3V0XE5hdk1lbnUucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = b-fco2u7z887

@@ -1,4 +1,5 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using PropertyManagementApp.Api.Data;
 using PropertyManagementApp.Shared.DTOs;
@@ -6,6 +7,7 @@ using PropertyManagementApp.Shared.DTOs;
 namespace PropertyManagementApp.Api.Controllers
 {
     [ApiController]
+    [Authorize(Roles = "admin,landlord")]
     [Route("api/[controller]")]
     public class RentSchedulesController : ControllerBase
     {
@@ -51,6 +53,7 @@ namespace PropertyManagementApp.Api.Controllers
 
             return Ok(dtos);
         }
+
 
         [HttpGet("{id}")]
         public async Task<ActionResult<RentScheduleDTO>> GetById(int id)

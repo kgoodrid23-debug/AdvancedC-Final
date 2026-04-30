@@ -1,0 +1,101 @@
+﻿@page "/login"
+@layout LoginLayout
+@inject IHttpClientFactory HttpClientFactory
+@inject TokenStore TokenStore
+@inject NavigationManager Nav
+@inject AuthenticationStateProvider AuthProvider
+
+@using System.Net.Http.Json
+@using PropertyManagementApp.Shared.DTOs;
+
+<MudContainer MaxWidth="MaxWidth.Small" Class="d-flex justify-center align-center" Style="height:100vh;">
+    <MudPaper Class="pa-6" Elevation="6" Style="width: 100%; max-width: 400px;">
+
+        <MudText Typo="Typo.h5" Class="mb-4 text-center">
+            Property Management Login
+        </MudText>
+
+        <MudTextField @bind-Value="model.Username"
+                      Label="Username"
+                      FullWidth="true"
+                      Class="mb-3" />
+
+        <MudTextField @bind-Value="model.Password"
+                      Label="Password"
+                      InputType="InputType.Password"
+                      FullWidth="true"
+                      Class="mb-3" />
+
+        @if (!string.IsNullOrEmpty(error))
+        {
+            <MudAlert Severity="Severity.Error" Class="mb-3">
+                @error
+            </MudAlert>
+        }
+
+        <MudButton Variant="Variant.Filled"
+                   Color="Color.Primary"
+                   FullWidth="true"
+                   OnClick="LoginUser">
+            Login
+        </MudButton>
+
+    </MudPaper>
+</MudContainer>
+
+@code {
+    private LoginRequestDTO model = new();
+    private string? error;
+
+    private async Task LoginUser()
+    {
+        error = null;
+        var Http = HttpClientFactory.CreateClient("ApiClient");
+
+        try
+        {
+            var response = await Http.PostAsJsonAsync("api/auth/login", model);
+
+            if (!response.IsSuccessStatusCode)
+            {
+                error = "Invalid username or password";
+                return;
+            }
+
+            var result = await response.Content.ReadFromJsonAsync<LoginResponseDTO>();
+
+            if (result == null)
+            {
+                error = "Login failed";
+                return;
+            }
+
+            // Save JWT
+            await TokenStore.SaveToken(result.Token);
+            ((CustomAuthStateProvider)AuthProvider).NotifyUserChanged();
+            // Redirect based on role
+            switch (result.Role)
+            {
+                case "admin":
+                    Nav.NavigateTo("/");
+                    break;
+
+                case "landlord":
+                    Nav.NavigateTo("/rent-collection");
+                    break;
+
+                case "tenant":
+                    Nav.NavigateTo("/rent-records");
+                    break;
+
+                default:
+                    Nav.NavigateTo("/");
+                    break;
+            }
+        }
+        catch
+        {
+            error = "Server error. Try again.";
+        }
+    }
+}
