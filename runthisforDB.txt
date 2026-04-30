@@ -1,0 +1,10 @@
+go to your SQL Object explorer right click on the database we have then press new query and copy and paste this is and then press run in the top left
+
+
+ALTER TABLE Properties ADD MonthlyRent decimal(18,2) NOT NULL DEFAULT(0);
+ALTER TABLE Properties ADD SecurityDeposit decimal(18,2) NOT NULL DEFAULT(0);
+ALTER TABLE Properties ADD Bedrooms int NOT NULL DEFAULT(0);
+ALTER TABLE Properties ADD Bathrooms decimal(18,1) NOT NULL DEFAULT(0);
+ALTER TABLE Properties ADD SquareFeet int NOT NULL DEFAULT(0);
+ALTER TABLE Properties ADD PropertyType nvarchar(max) NOT NULL DEFAULT('Apartment');
+ALTER TABLE Properties ADD Notes nvarchar(max) NOT NULL DEFAULT('');
