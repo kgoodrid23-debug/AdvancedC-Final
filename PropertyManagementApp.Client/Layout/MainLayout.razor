@@ -1,35 +1,130 @@
 ﻿@inherits LayoutComponentBase
-
-<MudThemeProvider />
-<MudPopoverProvider />
-<MudDialogProvider />
-<MudSnackbarProvider />
+@inject TokenStore TokenStore
+@inject AuthenticationStateProvider AuthStateProvider
+@inject NavigationManager Nav
+@using Microsoft.AspNetCore.Components.Authorization
 
 <MudLayout>
-    <MudAppBar Elevation="1">
-        <MudIconButton Icon="@Icons.Material.Filled.Menu" Color="Color.Inherit" Edge="Edge.Start"
+
+    <!-- Top Navbar -->
+    <MudAppBar Elevation="1" Class="admin-topbar">
+        <MudIconButton Icon="@Icons.Material.Filled.Menu"
+                       Edge="Edge.Start"
+                       Color="Color.Inherit"
                        OnClick="@(() => drawerOpen = !drawerOpen)" />
-        <MudText Typo="Typo.h6">Property Management App</MudText>
+
+        <MudText Typo="Typo.h6">Property Management</MudText>
+
+        <MudSpacer />
+
+        <MudIconButton Icon="@Icons.Material.Filled.Search" />
+        <MudIconButton Icon="@Icons.Material.Filled.Notifications" />
+        <MudMenu Icon="@Icons.Material.Filled.AccountCircle"
+                 Color="Color.Inherit"
+                 Edge="Edge.End"
+                 AnchorOrigin="Origin.BottomRight"
+                 TransformOrigin="Origin.TopRight">
+            <MudMenuItem OnClick="@Logout">Sign out</MudMenuItem>
+        </MudMenu>
     </MudAppBar>
-    <MudDrawer @bind-Open="drawerOpen" Elevation="2">
-        <MudNavMenu>
-            <MudNavLink Href="/rent-collection" Icon="@Icons.Material.Filled.AttachMoney">Rent Collection</MudNavLink>
-            <MudNavLink Href="/rent-collection/latefee" Icon="@Icons.Material.Filled.AttachMoney">Rent Collection Late Fees</MudNavLink>
-            <MudNavLink Href="/rent-records" Icon="@Icons.Material.Filled.Summarize">Rent Records</MudNavLink>
-            <MudNavLink Href="/maintenance" Icon="@Icons.Material.Filled.Build">Maintenance</MudNavLink>
-            <MudNavLink Href="/invoicing" Icon="@Icons.Material.Filled.Receipt">Invoicing</MudNavLink>
-            <MudNavLink Href="/eviction-prep" Icon="@Icons.Material.Filled.Gavel">Eviction Prep</MudNavLink>
-            <MudNavLink Href="/eviction-prep/templates" Icon="@Icons.Material.Filled.Gavel">Eviction Prep Templates</MudNavLink>
+
+
+    <!-- Sidebar -->
+    <MudDrawer @bind-Open="drawerOpen"
+               Elevation="0"
+               Class="admin-sidebar"
+               Breakpoint="Breakpoint.Md"
+               Variant="DrawerVariant.Responsive">
+
+        <div class="admin-logo">
+            <MudText Typo="Typo.h6">Property Manager</MudText>
+            <MudText Typo="Typo.caption">Admin Dashboard</MudText>
+        </div>
+
+        <MudNavMenu Class="admin-nav">
+
+            <MudText Class="nav-section">OVERVIEW</MudText>
+
+            <MudNavLink Href="/" Match="NavLinkMatch.All" Icon="@Icons.Material.Filled.Dashboard">
+                Dashboard
+            </MudNavLink>
+
+            <AuthorizeView Roles="admin">
+                <Authorized>
+
+                    <MudText Class="nav-section">FINANCIAL</MudText>
+
+                    <MudNavLink Href="/rent-collection" Icon="@Icons.Material.Filled.AttachMoney">
+                        Rent Collection
+                    </MudNavLink>
+
+                    <MudNavLink Href="/rent-records" Icon="@Icons.Material.Filled.Receipt">
+                        Rent Records
+                    </MudNavLink>
+
+                    <MudNavLink Href="/invoicing" Icon="@Icons.Material.Filled.Description">
+                        Invoices
+                    </MudNavLink>
+
+                    <MudText Class="nav-section">OPERATIONS</MudText>
+
+                    <MudNavLink Href="/maintenance" Icon="@Icons.Material.Filled.Build">
+                        Maintenance
+                    </MudNavLink>
+
+                    <MudNavLink Href="/eviction-prep" Icon="@Icons.Material.Filled.Gavel">
+                        Evictions
+                    </MudNavLink>
+
+                    <MudText Class="nav-section">MANAGEMENT</MudText>
+
+                    <MudNavLink Href="/properties" Icon="@Icons.Material.Filled.Home">
+                        Properties
+                    </MudNavLink>
+
+                    <MudNavLink Href="/tenants" Icon="@Icons.Material.Filled.People">
+                        Tenants
+                    </MudNavLink>
+
+                </Authorized>
+            </AuthorizeView>
+
+            <AuthorizeView Roles="tenant">
+                <Authorized>
+
+                    <MudText Class="nav-section">TENANT</MudText>
+
+                    <MudNavLink Href="/payments" Icon="@Icons.Material.Filled.Payments">
+                        Payments
+                    </MudNavLink>
+
+                    <MudNavLink Href="/profile" Icon="@Icons.Material.Filled.Person">
+                        Profile
+                    </MudNavLink>
+
+                </Authorized>
+            </AuthorizeView>
 
         </MudNavMenu>
+
     </MudDrawer>
-    <MudMainContent>
-        <MudContainer MaxWidth="MaxWidth.ExtraLarge" Class="mt-4">
+
+
+    <!-- Main Content -->
+    <MudMainContent Class="admin-content">
+        <MudContainer MaxWidth="MaxWidth.ExtraLarge">
             @Body
         </MudContainer>
     </MudMainContent>
+
 </MudLayout>
 
 @code {
     private bool drawerOpen = true;
+
+    private async Task Logout()
+    {
+        await TokenStore.ClearToken();
+        Nav.NavigateTo("/login", forceLoad: true);
+    }
 }

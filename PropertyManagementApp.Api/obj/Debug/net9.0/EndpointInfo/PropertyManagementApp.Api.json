@@ -1,10 +1,88 @@
 {
   "openapi": "3.0.4",
   "info": {
-    "title": "PropertyManagementApp.Api",
-    "version": "1.0"
+    "title": "Property Management API",
+    "version": "v1"
   },
   "paths": {
+    "/api/Auth/secure-test": {
+      "get": {
+        "tags": [
+          "Auth"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Auth/register": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "parameters": [
+          {
+            "name": "username",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "password",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "role",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Auth/login": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
     "/api/CommunicationLog": {
       "get": {
         "tags": [
@@ -1376,7 +1454,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/LateFeePoilcyDTO"
+                    "$ref": "#/components/schemas/LateFeePolicyDTO"
                   }
                 }
               },
@@ -1384,7 +1462,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/LateFeePoilcyDTO"
+                    "$ref": "#/components/schemas/LateFeePolicyDTO"
                   }
                 }
               },
@@ -1392,7 +1470,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/LateFeePoilcyDTO"
+                    "$ref": "#/components/schemas/LateFeePolicyDTO"
                   }
                 }
               }
@@ -1421,17 +1499,17 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/LateFeePoilcyDTO"
+                "$ref": "#/components/schemas/LateFeePolicyDTO"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/LateFeePoilcyDTO"
+                "$ref": "#/components/schemas/LateFeePolicyDTO"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/LateFeePoilcyDTO"
+                "$ref": "#/components/schemas/LateFeePolicyDTO"
               }
             }
           }
@@ -2807,7 +2885,7 @@
         },
         "additionalProperties": false
       },
-      "LateFeePoilcyDTO": {
+      "LateFeePolicyDTO": {
         "type": "object",
         "properties": {
           "id": {
@@ -2828,6 +2906,20 @@
           },
           "perDayAccrual": {
             "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      },
+      "LoginRequestDTO": {
+        "type": "object",
+        "properties": {
+          "username": {
+            "type": "string",
+            "nullable": true
+          },
+          "password": {
+            "type": "string",
+            "nullable": true
           }
         },
         "additionalProperties": false
@@ -3053,6 +3145,19 @@
         },
         "additionalProperties": false
       }
+    },
+    "securitySchemes": {
+      "Bearer": {
+        "type": "http",
+        "description": "Enter: Bearer {your JWT token}",
+        "scheme": "bearer",
+        "bearerFormat": "JWT"
+      }
     }
-  }
+  },
+  "security": [
+    {
+      "Bearer": [ ]
+    }
+  ]
 }

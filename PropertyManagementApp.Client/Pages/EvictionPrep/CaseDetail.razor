@@ -1,12 +1,15 @@
 ﻿@page "/eviction-prep/{Id:int}"
+@using Microsoft.AspNetCore.Authorization
 @using PropertyManagementApp.Shared.DTOs
-@inject HttpClient Http
+@inject IHttpClientFactory HttpClientFactory
 @inject NavigationManager Nav
+
+@attribute [Authorize(Roles = "Admin")]
 
 <PageTitle>Eviction Case</PageTitle>
 
 <MudAlert Severity="Severity.Warning" Class="mb-4">
-    This toolkit provides document templates and general process guidance only. It does NOT constitute legal advice. Always consult a licensed attorney before initiating eviction proceedings.
+    This toolkit provides document templates and general process guidance only. It does NOT constitute legal advice.
 </MudAlert>
 
 @if (evictionCase == null)
@@ -15,12 +18,19 @@
 }
 else
 {
-    <MudText Typo="Typo.h4" Class="mb-2">Case: @evictionCase.TenantName</MudText>
-    <MudText Class="mb-4">@evictionCase.PropertyAddress — @evictionCase.Reason — @evictionCase.Status</MudText>
+    <MudText Typo="Typo.h4" Class="mb-2">
+        Case: @evictionCase.TenantName
+    </MudText>
+
+    <MudText Class="mb-4">
+        @evictionCase.PropertyAddress — @evictionCase.Reason — @evictionCase.Status
+    </MudText>
 
     <MudGrid>
+
         <MudItem xs="12" md="6">
             <MudText Typo="Typo.h6" Class="mb-2">Checklist</MudText>
+
             @foreach (var step in evictionCase.Steps)
             {
                 <MudCheckBox Value="@step.IsComplete"
@@ -31,25 +41,40 @@ else
 
         <MudItem xs="12" md="6">
             <MudText Typo="Typo.h6" Class="mb-2">Notices</MudText>
+
             @foreach (var notice in evictionCase.Notices)
             {
                 <MudCard Class="mb-2">
                     <MudCardContent>
                         <MudText Typo="Typo.subtitle2">@notice.NoticeType</MudText>
-                        <MudText Typo="Typo.body2">@notice.DeliveryMethod — @notice.GeneratedAt.ToShortDateString()</MudText>
+                        <MudText Typo="Typo.body2">
+                            @notice.DeliveryMethod — @notice.GeneratedAt.ToShortDateString()
+                        </MudText>
                     </MudCardContent>
                 </MudCard>
             }
-            <MudButton Variant="Variant.Filled" Color="Color.Primary" Class="mt-2"
+
+            <MudButton Variant="Variant.Filled"
+                       Color="Color.Primary"
+                       Class="mt-2"
                        OnClick="@(() => Nav.NavigateTo($"/eviction-prep/{Id}/notice/late-rent-notice"))">
                 Generate Notice
             </MudButton>
         </MudItem>
 
         <MudItem xs="12">
-            <MudTextField @bind-Value="evictionCase.AttorneyNotes" Label="Attorney Notes" Lines="4" />
-            <MudButton Variant="Variant.Filled" Color="Color.Primary" Class="mt-2" OnClick="Save">Save Notes</MudButton>
+            <MudTextField @bind-Value="evictionCase.AttorneyNotes"
+                          Label="Attorney Notes"
+                          Lines="4" />
+
+            <MudButton Variant="Variant.Filled"
+                       Color="Color.Primary"
+                       Class="mt-2"
+                       OnClick="Save">
+                Save Notes
+            </MudButton>
         </MudItem>
+
     </MudGrid>
 }
 
@@ -58,20 +83,29 @@ else
 
     private EvictionCaseDTO? evictionCase;
 
+    private HttpClient Http => HttpClientFactory.CreateClient("ApiClient");
+
     protected override async Task OnInitializedAsync()
     {
-        evictionCase = await Http.GetFromJsonAsync<EvictionCaseDTO>($"api/evictioncase/{Id}");
+        evictionCase = await Http.GetFromJsonAsync<EvictionCaseDTO>(
+            $"api/evictioncase/{Id}");
     }
 
     private async Task ToggleStep(EvictionStepDTO step, bool value)
     {
         step.IsComplete = value;
-        await Http.PutAsJsonAsync($"api/evictioncase/{Id}/steps/{step.Id}", step);
+
+        await Http.PutAsJsonAsync(
+            $"api/evictioncase/{Id}/steps/{step.Id}",
+            step);
+
         await OnInitializedAsync();
     }
 
     private async Task Save()
     {
-        await Http.PutAsJsonAsync($"api/evictioncase/{Id}", evictionCase);
+        await Http.PutAsJsonAsync(
+            $"api/evictioncase/{Id}",
+            evictionCase);
     }
 }

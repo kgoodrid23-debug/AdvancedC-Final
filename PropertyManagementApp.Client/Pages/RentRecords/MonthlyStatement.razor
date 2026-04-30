@@ -1,6 +1,6 @@
 ﻿@page "/rent-records/statement/{Id:int}"
 @using PropertyManagementApp.Shared.DTOs
-@inject HttpClient Http
+@inject IHttpClientFactory HttpClientFactory
 @inject IJSRuntime JS
 
 <PageTitle>Monthly Statement</PageTitle>
@@ -44,6 +44,8 @@ else
 
     protected override async Task OnInitializedAsync()
     {
+        var Http = HttpClientFactory.CreateClient("ApiClient");
+
         tenant = await Http.GetFromJsonAsync<TenantDTO>($"api/tenants/{Id}");
         schedules = await Http.GetFromJsonAsync<List<RentScheduleDTO>>($"api/rentschedules?tenantId={Id}") ?? new();
     }

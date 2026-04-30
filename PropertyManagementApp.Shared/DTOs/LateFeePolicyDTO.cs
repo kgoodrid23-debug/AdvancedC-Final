@@ -1,6 +1,6 @@
 ﻿namespace PropertyManagementApp.Shared.DTOs
 {
-    public class LateFeePoilcyDTO
+    public class LateFeePolicyDTO
     {
         public int Id { get; set; }
         public int GracePeriodDays { get; set; }

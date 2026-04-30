@@ -1,6 +1,6 @@
 ﻿@page "/rent-collection/{Id:int}"
 @using PropertyManagementApp.Shared.DTOs
-@inject HttpClient Http
+@inject IHttpClientFactory HttpClientFactory
 @inject NavigationManager Nav
 
 <PageTitle>Tenant Detail</PageTitle>
@@ -21,6 +21,7 @@ else
                         <MudText Typo="Typo.h6">Rent Details</MudText>
                     </CardHeaderContent>
                 </MudCardHeader>
+
                 <MudCardContent>
                     <MudText>Property: @schedule.PropertyAddress</MudText>
                     <MudText>Unit: @schedule.Unit</MudText>
@@ -29,9 +30,19 @@ else
                     <MudText>Status: @schedule.Status</MudText>
                     <MudText>Late Fee: @schedule.LateFee.ToString("C")</MudText>
                 </MudCardContent>
+
                 <MudCardActions>
-                    <MudButton Variant="Variant.Filled" Color="Color.Success" OnClick="OpenMarkPaidDialog">Mark Paid</MudButton>
-                    <MudButton Variant="Variant.Filled" Color="Color.Warning" OnClick="ApplyLateFee">Apply Late Fee</MudButton>
+                    <MudButton Variant="Variant.Filled"
+                               Color="Color.Success"
+                               OnClick="OpenMarkPaidDialog">
+                        Mark Paid
+                    </MudButton>
+
+                    <MudButton Variant="Variant.Filled"
+                               Color="Color.Warning"
+                               OnClick="ApplyLateFee">
+                        Apply Late Fee
+                    </MudButton>
                 </MudCardActions>
             </MudCard>
         </MudItem>
@@ -43,15 +54,18 @@ else
                         <MudText Typo="Typo.h6">Chase Actions</MudText>
                     </CardHeaderContent>
                 </MudCardHeader>
+
                 <MudCardContent>
                     <MudButton FullWidth="true" Variant="Variant.Outlined" Color="Color.Primary" Class="mb-2"
                                OnClick="@(() => SendReminder("SMS", "Day 1 reminder sent"))">
                         Day 1 — Send Reminder Text
                     </MudButton>
+
                     <MudButton FullWidth="true" Variant="Variant.Outlined" Color="Color.Warning" Class="mb-2"
                                OnClick="@(() => SendReminder("Email", "Late notice sent"))">
                         Day 3 — Send Late Notice
                     </MudButton>
+
                     <MudButton FullWidth="true" Variant="Variant.Outlined" Color="Color.Error"
                                OnClick="@(() => SendReminder("Email", "Final notice sent"))">
                         Final — Send Final Notice
@@ -67,6 +81,7 @@ else
                         <MudText Typo="Typo.h6">Communication Log</MudText>
                     </CardHeaderContent>
                 </MudCardHeader>
+
                 <MudCardContent>
                     @if (communications == null)
                     {
@@ -82,7 +97,9 @@ else
                             @foreach (var log in communications)
                             {
                                 <MudTimelineItem>
-                                    <MudText Typo="Typo.subtitle2">@log.Type — @log.SentAt.ToShortDateString()</MudText>
+                                    <MudText Typo="Typo.subtitle2">
+                                        @log.Type — @log.SentAt.ToShortDateString()
+                                    </MudText>
                                     <MudText>@log.Message</MudText>
                                 </MudTimelineItem>
                             }
@@ -95,16 +112,20 @@ else
 
     <MudDialog @bind-Visible="markPaidVisible">
         <TitleContent>Mark Payment</TitleContent>
+
         <DialogContent>
             <MudNumericField @bind-Value="paymentAmount" Label="Amount Paid" Format="C" />
+
             <MudSelect @bind-Value="paymentMethod" Label="Payment Method">
                 <MudSelectItem Value="@("ACH")">ACH</MudSelectItem>
                 <MudSelectItem Value="@("Card")">Card</MudSelectItem>
                 <MudSelectItem Value="@("Check")">Check</MudSelectItem>
                 <MudSelectItem Value="@("Cash")">Cash</MudSelectItem>
             </MudSelect>
+
             <MudTextField @bind-Value="transactionRef" Label="Transaction Reference" />
         </DialogContent>
+
         <DialogActions>
             <MudButton OnClick="@(() => markPaidVisible = false)">Cancel</MudButton>
             <MudButton Color="Color.Success" OnClick="MarkPaid">Confirm</MudButton>
@@ -117,6 +138,7 @@ else
 
     private RentScheduleDTO? schedule;
     private List<CommunicationLogDTO>? communications;
+
     private bool markPaidVisible = false;
     private decimal paymentAmount;
     private string paymentMethod = "ACH";
@@ -124,8 +146,14 @@ else
 
     protected override async Task OnInitializedAsync()
     {
-        schedule = await Http.GetFromJsonAsync<RentScheduleDTO>($"api/rentschedules/{Id}");
-        communications = await Http.GetFromJsonAsync<List<CommunicationLogDTO>>($"api/communicationlogs?tenantId={schedule?.TenantId}");
+        var Http = HttpClientFactory.CreateClient("ApiClient");
+
+        schedule = await Http.GetFromJsonAsync<RentScheduleDTO>(
+            $"api/rentschedules/{Id}");
+
+        communications = await Http.GetFromJsonAsync<List<CommunicationLogDTO>>(
+            $"api/communicationlogs?tenantId={schedule?.TenantId}");
+
         paymentAmount = schedule?.BaseRent ?? 0;
     }
 
@@ -133,6 +161,8 @@ else
 
     private async Task MarkPaid()
     {
+        var Http = HttpClientFactory.CreateClient("ApiClient");
+
         var payment = new RentPaymentDTO
         {
             TenantId = schedule!.TenantId,
@@ -149,17 +179,22 @@ else
         await Http.PutAsJsonAsync($"api/rentschedules/{Id}", schedule);
 
         markPaidVisible = false;
+
         await OnInitializedAsync();
     }
 
     private async Task ApplyLateFee()
     {
+        var Http = HttpClientFactory.CreateClient("ApiClient");
+
         await Http.PostAsJsonAsync($"api/rentschedules/{Id}/apply-late-fee", new { });
         await OnInitializedAsync();
     }
 
     private async Task SendReminder(string type, string message)
     {
+        var Http = HttpClientFactory.CreateClient("ApiClient");
+
         var log = new CommunicationLogDTO
         {
             TenantId = schedule!.TenantId,
@@ -167,6 +202,7 @@ else
             Message = message,
             SentBy = "System"
         };
+
         await Http.PostAsJsonAsync("api/communicationlogs", log);
         await OnInitializedAsync();
     }

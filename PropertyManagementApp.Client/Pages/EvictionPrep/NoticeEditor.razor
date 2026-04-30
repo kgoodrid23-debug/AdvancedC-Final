@@ -1,6 +1,6 @@
 ﻿@page "/eviction-prep/{CaseId:int}/notice/{Type}"
 @using PropertyManagementApp.Shared.DTOs
-@inject HttpClient Http
+@inject IHttpClientFactory HttpClientFactory
 @inject IJSRuntime JS
 
 <PageTitle>Notice Editor</PageTitle>
@@ -37,6 +37,8 @@ else
     private TenantDTO? tenant;
     private PropertyDTO? property;
 
+    private HttpClient Http => HttpClientFactory.CreateClient("ApiClient");
+
     protected override async Task OnInitializedAsync()
     {
         var template = await Http.GetFromJsonAsync<EvictionTemplateDTO>($"api/evictiontemplates/{Type}");
@@ -65,6 +67,7 @@ else
             NoticeText = noticeText ?? string.Empty,
             DeliveryMethod = deliveryMethod
         };
+
         await Http.PostAsJsonAsync($"api/evictioncase/{CaseId}/notices", notice);
     }
 

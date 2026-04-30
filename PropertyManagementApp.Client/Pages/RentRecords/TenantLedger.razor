@@ -1,6 +1,6 @@
 ﻿@page "/rent-records/tenant/{Id:int}"
 @using PropertyManagementApp.Shared.DTOs
-@inject HttpClient Http
+@inject IHttpClientFactory HttpClientFactory
 
 <PageTitle>Tenant Ledger</PageTitle>
 
@@ -38,6 +38,8 @@ else
 
     protected override async Task OnInitializedAsync()
     {
+        var Http = HttpClientFactory.CreateClient("ApiClient");
+
         tenant = await Http.GetFromJsonAsync<TenantDTO>($"api/tenants/{Id}");
         var schedules = await Http.GetFromJsonAsync<List<RentScheduleDTO>>($"api/rentschedules?tenantId={Id}");
         var payments = await Http.GetFromJsonAsync<List<RentPaymentDTO>>($"api/rentpayments?tenantId={Id}");

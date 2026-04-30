@@ -1,6 +1,6 @@
 ﻿@page "/invoicing/{Id:int}/edit"
 @using PropertyManagementApp.Shared.DTOs
-@inject HttpClient Http
+@inject IHttpClientFactory HttpClientFactory
 @inject NavigationManager Nav
 
 <PageTitle>Edit Invoice</PageTitle>
@@ -18,9 +18,14 @@ else
             <MudNumericField @bind-Value="invoice.Discount" Label="Discount" Format="C" Class="mb-3" />
             <MudTextField @bind-Value="invoice.Notes" Label="Notes" Lines="3" Class="mb-3" />
         </MudCardContent>
+
         <MudCardActions>
-            <MudButton Variant="Variant.Filled" Color="Color.Primary" OnClick="Save">Save Changes</MudButton>
-            <MudButton OnClick="@(() => Nav.NavigateTo($"/invoicing/{Id}"))">Cancel</MudButton>
+            <MudButton Variant="Variant.Filled" Color="Color.Primary" OnClick="Save">
+                Save Changes
+            </MudButton>
+            <MudButton OnClick="@(() => Nav.NavigateTo($"/invoicing/{Id}"))">
+                Cancel
+            </MudButton>
         </MudCardActions>
     </MudCard>
 }
@@ -30,6 +35,8 @@ else
 
     private InvoiceDTO? invoice;
 
+    private HttpClient Http => HttpClientFactory.CreateClient("ApiClient");
+
     protected override async Task OnInitializedAsync()
     {
         invoice = await Http.GetFromJsonAsync<InvoiceDTO>($"api/invoice/{Id}");
@@ -38,6 +45,7 @@ else
     private async Task Save()
     {
         await Http.PutAsJsonAsync($"api/invoice/{Id}", invoice);
+
         Nav.NavigateTo($"/invoicing/{Id}");
     }
 }

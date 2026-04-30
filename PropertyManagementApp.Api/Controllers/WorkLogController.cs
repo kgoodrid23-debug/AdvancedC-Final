@@ -1,11 +1,14 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using PropertyManagementApp.Api.Data;
 using PropertyManagementApp.Shared.DTOs;
 
 namespace PropertyManagementApp.Api.Controllers
 {
+
     [ApiController]
+    [Authorize(Roles = "admin,landlord")]
     [Route("api/[controller]")]
     public class WorkLogController : ControllerBase
     {
